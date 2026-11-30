@@ -757,3 +757,8 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 27/11/2026 | PRIVÉE-MONDE | OpenAI Private Inference ; GPT-6.2 Astra optimisation ; NVIDIA Nemotron Parse 2.0 ; MAGI-2 ; Siren | TLDR AI/AlphaSignal 26/11 | [NOUVEAU — 1 source]
 27/11/2026 | ACADÉMIQUE | ω=9/4 (Aaronson) ; speculative encoding ; FrontierPhysics ; KET-RAG | TLDR/AlphaSignal 26/11 | [SUITE/NOUVEAU — 1 source]
 27/11/2026 | LEVÉES | ElevenLabs 33 Md$ (rumeur) ; Korben 10,2 M€ ; Synature 5,5 M€ ; WaterSense 5,75 M€ | Sifted 27/11 | [NOUVEAU — 1 source]
+
+30/11/2026 | PUBLIQUE-INT | BIS règle accès distant GPU (16/11, en vigueur 19/11) ; vendeurs excluent neoclouds louant à la Chine | CNBC 26/11 ; TLDR 27/11 | [NOUVEAU — texte BIS non vérifié]
+30/11/2026 | PRIVÉE-MONDE | Thariq Shihipar Anthropic→OpenAI ; Drive Claude ; GPT-6.2 Astra/Sol coût tokens ; Qwen3.5-9B ; Tencent DFly2 ; llama.cpp 1.0 | TLDR AI 27/11 ; AlphaSignal 27/11 ; The Batch 27/11 | [NOUVEAU — 1 source]
+30/11/2026 | ACADÉMIQUE | BRIDGE mémoire RAG ; StateBridge ; LayerStream ; CLEAR tokenisation ; CCNN ; QDD-MM | AlphaSignal 27+29/11 ; The Batch 27/11 ; TLDR AI 27/11 | [NOUVEAU — 1 source]
+30/11/2026 | LEVÉES | Lute 17,2 M€ ; Nextesy 9,48 M€ ; Spctr 2,8 M€ ; Lampsy 1,1 M€ | Sifted 30/11 | [SUITE Lute de 26/11 ; autres NOUVEAU — 1 source]

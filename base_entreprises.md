@@ -1689,3 +1689,23 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 
 ## Anthropic — ajout 27/11/2026
 - Orientations : Opus 5.6 en test A/B présumé (26/11/2026, non confirmé) ; client de capacité orbitale SpaceX (WSJ via TLDR 26/11/2026, 1 source).
+
+## Lute Robotics (Pologne, robotique tactile) — ajout 30/11/2026
+- Dernière MAJ : 30/11/2026
+- Financement : 17,2 M€ pre-seed + seed ; OTB Ventures, Forward.one, Credo Ventures, Seedcamp ; Inovo VC, Borusan Ventures, FF Venture Capital (Sifted 30/11/2026). Annoncé « 20 M$ » le 26/11.
+
+## Nextesy (Suisse, agents IA d'administration) — ajout 30/11/2026
+- Dernière MAJ : 30/11/2026
+- Financement : seed 9,48 M€ mené par Swisscom Ventures ; HIAG, Fifth Quarter, Herbert VC (Sifted 30/11/2026).
+
+## NVIDIA — ajout 30/11/2026
+- Dernière MAJ : 30/11/2026
+- Orientations stratégiques : règle BIS (16/11, en vigueur 19/11/2026) sur l'accès distant ; vendeurs excluent les neoclouds louant à des clients chinois ; seuil NVIDIA 50 % antérieur (CNBC 26/11/2026).
+
+## Anthropic — ajout 30/11/2026
+- Dernière MAJ : 30/11/2026
+- Équipes : Thariq Shihipar rejoint OpenAI (27/11/2026, 1 source). Produit : navigateur Google Drive en préparation (TestingCatalog 27/11/2026).
+
+## OpenAI — ajout 30/11/2026
+- Dernière MAJ : 30/11/2026
+- Produits : GPT-6.2 Astra/Sol critiqués pour baisse de tokens de raisonnement (réglage coût présumé, 27/11/2026, analyse tierce).
