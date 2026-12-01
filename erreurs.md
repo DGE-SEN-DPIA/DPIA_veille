@@ -89,3 +89,4 @@
 26/11/2026 | SOURCES | openai.com, DeepMind, Commission (Quantum Act texte primaire), sifted.eu, tiers B/C non balayés ; PitchBook corps illisible ; page Anthropic news entrée 26/11 sans titre | non résolu
 27/11/2026 | SOURCES | openai.com, DeepMind, Commission, sifted.eu, tiers B/C non balayés ; PitchBook corps non exploité ; recherches publique sans fait daté ; ElevenLabs 33 Md$ 1 source | non résolu
 30/11/2026 | SOURCES | openai.com, DeepMind, Commission, sifted.eu, tiers B/C non balayés ; PitchBook non lu ; texte BIS primaire non consulté ; date llama.cpp 1.0 et étude CLEAR non confirmées | non résolu
+01/12/2026 | SOURCES | openai.com, DeepMind, Commission, sifted.eu, tiers B/C non balayés ; AlphaSignal/PitchBook non exploités ; Riverlane/Sunrise 1 source ; re:Invent 2026 non indexé | non résolu

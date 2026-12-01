@@ -762,3 +762,9 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 30/11/2026 | PRIVÉE-MONDE | Thariq Shihipar Anthropic→OpenAI ; Drive Claude ; GPT-6.2 Astra/Sol coût tokens ; Qwen3.5-9B ; Tencent DFly2 ; llama.cpp 1.0 | TLDR AI 27/11 ; AlphaSignal 27/11 ; The Batch 27/11 | [NOUVEAU — 1 source]
 30/11/2026 | ACADÉMIQUE | BRIDGE mémoire RAG ; StateBridge ; LayerStream ; CLEAR tokenisation ; CCNN ; QDD-MM | AlphaSignal 27+29/11 ; The Batch 27/11 ; TLDR AI 27/11 | [NOUVEAU — 1 source]
 30/11/2026 | LEVÉES | Lute 17,2 M€ ; Nextesy 9,48 M€ ; Spctr 2,8 M€ ; Lampsy 1,1 M€ | Sifted 30/11 | [SUITE Lute de 26/11 ; autres NOUVEAU — 1 source]
+
+01/12/2026 | PRIVÉE-FR | Mistral Multimodal Embed (Clipstral) 1,2 Md param, Apache 2.0, 30/11 ; SOTA ≤4B sur retrieval image/vidéo/long contexte | mistral.ai 30/11 | [NOUVEAU — source primaire, chiffres éditeur]
+01/12/2026 | PRIVÉE-FR | Neolabs européens (AMI Labs, Ineffable ~1 Md$ seed chacun) ; doutes investisseurs | Sifted 30/11 | [NOUVEAU — 1 source]
+01/12/2026 | PRIVÉE-MONDE | OpenAI contre-attaque Apple (fournisseurs, clauses emploi) ; NVIDIA Nemotron-Labs-Image 30B-A3B ; Samsung humanoïde CES 2027 (rumeur) ; Blomfield quitte Anthropic (non confirmé) ; valo IPO Anthropic 1,4 Tn$ vs 1,76 Tn$ | Bloomberg 27/11 via TLDR ; TLDR AI 30/11 ; Sifted 30/11 | [NOUVEAU/SUITE — 1 source]
+01/12/2026 | ACADÉMIQUE | Claude labo simulé ; cadrage tâche Claude Code ; Cryptography Incident Review Group ; étude fondateurs robotique EU | TLDR 30/11 ; Sifted 30/11 | [NOUVEAU — 1 source]
+01/12/2026 | LEVÉES | Riverlane 140 M$ D (1,2 Md$) NVIDIA/AMD ; Sunrise Robotics 40 M$ A ; Reonic 40 M€ B ; Ace Waves 10 M$ ; Now Vision 2 M€ ; Granite 1,5 M€ ; ElevenLabs 33 Md$ (discussions) | Sifted 01/12 | [NOUVEAU — 1 source]

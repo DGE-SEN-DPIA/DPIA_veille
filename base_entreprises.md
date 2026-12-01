@@ -1709,3 +1709,31 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## OpenAI — ajout 30/11/2026
 - Dernière MAJ : 30/11/2026
 - Produits : GPT-6.2 Astra/Sol critiqués pour baisse de tokens de raisonnement (réglage coût présumé, 27/11/2026, analyse tierce).
+
+## Mistral AI (France, modèles de fondation) — ajout 01/12/2026
+- Dernière MAJ : 01/12/2026
+- Produits / modèles : Multimodal Embed (« Clipstral »), 1,2 Md param, poids ouverts Apache 2.0 (Hugging Face), image/vidéo/texte multilingue, 1 GPU H100/H200 ; fine-tuning via Mistral Forge (mistral.ai, 30/11/2026).
+- À surveiller : prix API non communiqué.
+
+## Riverlane (Royaume-Uni, correction d'erreurs quantique)
+- Dernière MAJ : 01/12/2026
+- Financement : série D 140 M$, valo 1,2 Md$, avec NVIDIA et AMD selon Sifted (01/12/2026, 1 source).
+- À surveiller : confirmation primaire.
+
+## Sunrise Robotics (Europe, cellules robotiques industrielles)
+- Dernière MAJ : 01/12/2026
+- Financement : série A 40 M$ menée par Atomico ; Plural, Thomas Wolf (HF), Markus Villig (Sifted, 01/12/2026, exclusivité).
+- Orientations stratégiques : déploiement de cellules robotiques pour la fabrication.
+
+## Anthropic — ajout 01/12/2026
+- Dernière MAJ : 01/12/2026
+- Orientations stratégiques : départ de Tom Blomfield « according to reports » (Sifted 30/11, non confirmé). Valo IPO citée à 1,4 Tn$ (Sifted 30/11) vs 1,76 Tn$ (24/11) — contradiction à vérifier.
+
+## OpenAI — ajout 01/12/2026
+- Dernière MAJ : 01/12/2026
+- Orientations stratégiques : demande reconventionnelle contre Apple (pression sur fournisseurs, clauses d'emploi), en réponse à la plainte d'Apple pour vol de secrets (Bloomberg 27/11 via TLDR 30/11, 1 source).
+
+## NVIDIA — ajout 01/12/2026
+- Dernière MAJ : 01/12/2026
+- Produits / modèles : Nemotron-Labs-Image-30B-A3B (poids, tokenizer, code) ; Auto Ontology (GitHub) (TLDR AI 30/11).
+- Financement : investisseur dans Riverlane (D, 140 M$, Sifted 01/12, 1 source).
