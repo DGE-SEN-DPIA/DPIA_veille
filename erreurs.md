@@ -90,3 +90,4 @@
 27/11/2026 | SOURCES | openai.com, DeepMind, Commission, sifted.eu, tiers B/C non balayés ; PitchBook corps non exploité ; recherches publique sans fait daté ; ElevenLabs 33 Md$ 1 source | non résolu
 30/11/2026 | SOURCES | openai.com, DeepMind, Commission, sifted.eu, tiers B/C non balayés ; PitchBook non lu ; texte BIS primaire non consulté ; date llama.cpp 1.0 et étude CLEAR non confirmées | non résolu
 01/12/2026 | SOURCES | openai.com, DeepMind, Commission, sifted.eu, tiers B/C non balayés ; AlphaSignal/PitchBook non exploités ; Riverlane/Sunrise 1 source ; re:Invent 2026 non indexé | non résolu
+02/12/2026 | SOURCES | openai.com, DeepMind, Commission (art. 50 non relu en primaire), sifted.eu direct, tiers B/C non balayés ; PitchBook illisible ; re:Invent keynote non indexé ; Anthropic ML-KEM/ML-DSA non trouvé en primaire ; Quandela 130 M€ 1 source | non résolu

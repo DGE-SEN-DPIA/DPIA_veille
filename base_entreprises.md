@@ -1737,3 +1737,31 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - Dernière MAJ : 01/12/2026
 - Produits / modèles : Nemotron-Labs-Image-30B-A3B (poids, tokenizer, code) ; Auto Ontology (GitHub) (TLDR AI 30/11).
 - Financement : investisseur dans Riverlane (D, 140 M$, Sifted 01/12, 1 source).
+
+## Anthropic — ajout 02/12/2026
+- Dernière MAJ : 02/12/2026
+- Orientations stratégiques : pré-entraînement du prochain modèle repoussé de novembre à janvier 2027 (alignement/sécurité ; report supplémentaire si objectifs non atteints) ; essai Amodei « pace the frontier » pt 2 : délai légal 60-90 j avant usage d'un modèle plus capable pour la R&D de ses successeurs, pause volontaire 14 j ; >18 000 failles internes corrigées, >100 salariés réaffectés (darioamodei.com, 11/2026 ; Ars Technica 30/11).
+- Produits : Claude Security (plugin, blocage de merges GitHub) ; Claude Projects bêta Team/Enterprise (01/12, AlphaSignal/TLDR AI).
+- À surveiller : cryptographie ML-KEM/ML-DSA (non confirmé primaire).
+
+## NVIDIA — ajout 02/12/2026
+- Dernière MAJ : 02/12/2026
+- Orientations stratégiques : refonte du conseil à l'étude (Semafor 30/11 via TechCrunch) ; conformité export/sécurité nationale renforcée (30/11) ; auditions Huang Chambre 01/12, Sénat 03/12.
+- À surveiller : issue des auditions ; composition du conseil ; enquête Megaspeed.
+
+## Mistral AI (France) — ajout 02/12/2026
+- Dernière MAJ : 02/12/2026
+- Produits / modèles : Voxtral Transcribe 3 — article technique 01/12/2026 (transcription temps réel, diarisation, 50+ langues).
+
+## Quandela (France, ordinateurs quantiques photoniques)
+- Dernière MAJ : 02/12/2026
+- Financement : 130 M€ (Sifted 02/12/2026, 1 source) ; investisseurs : ALC Capital, Firgun Ventures, Equans, Habert Dassault Finance, King William Street, 574 Invest, Bpifrance, EIC Fund, Crédit Mutuel Innovation, Omnes Capital. Antérieur : 50 M€ (07/11/2023).
+- À surveiller : confirmation par communiqué Quandela ; tour non précisé.
+
+## Amazon / AWS (États-Unis, cloud & IA) — ajout 02/12/2026
+- Dernière MAJ : 02/12/2026
+- Produits : AWS Quick Docs (préversion déc.), Sheets/Slides (janv.) ; Project C2 (800 bugs, 22 projets OSS) ; projet de vente de puces IA à des tiers (Bloomberg 29/11, 1 source). re:Invent 2026 keynote 01/12 non couvert.
+
+## Aries Global (Royaume-Uni, rachat de sociétés B2B + IA agentique)
+- Dernière MAJ : 02/12/2026
+- Financement : 500 M$, lead General Catalyst Customer Value Fund (Sifted 02/12/2026, 1 source).
