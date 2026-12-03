@@ -1765,3 +1765,24 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## Aries Global (Royaume-Uni, rachat de sociétés B2B + IA agentique)
 - Dernière MAJ : 02/12/2026
 - Financement : 500 M$, lead General Catalyst Customer Value Fund (Sifted 02/12/2026, 1 source).
+
+## Mises à jour du 03/12/2026
+### Amazon / AWS (complément)
+- Dernière MAJ : 03/12/2026
+- Produits / modèles : 01/12/2026 — Ergo, premier modèle à poids ouverts (code/agents), DeepSWE 74,2 % pass@1 (chiffres éditeur) ; puce Trainium3SR (aperçu limité, jusqu'à 2 200 tokens/s sur Ergo) ; AWS Context GA ; Greenlight (aperçu). [aboutamazon.com 01/12 ; TLDR AI 02/12]
+- Contrats & partenariats : élargissement partenariat OpenAI–AWS (cybersécurité sur Bedrock, ingénieurs déployés) [sponsorisé, à vérifier].
+- À surveiller : licence, prix et paramètres d'Ergo (1,1 T selon TLDR) ; Quick Docs/Sheets/Slides.
+### NVIDIA (complément)
+- Dernière MAJ : 03/12/2026
+- Produits / modèles : 01/12/2026 GTC Washington — Nemotron 4 (Super début 2027 ; Ultra/Lightning ensuite), Nemotron 3.5 Decision mi-déc., GR00T 2 (accès anticipé), Alpamayo 2 Edge.
+- Contrats & partenariats : Nemotron Coalition (Mistral, H Company, NAVER, Perplexity, Databricks…) ; Kyber Galaxy en orbite avec SpaceX en 2027.
+- Orientations stratégiques : Trump envisage une prise de participation (Bloomberg 01/12, 1 source) ; audition Sénat 03/12.
+### Mistral (complément)
+- Dernière MAJ : 03/12/2026
+- Produits / modèles : 02/12/2026 — GLM-5.4 (Z.ai) sur Mistral Cloud dès le jour du lancement ; filigrane Keyrings/TextOrca ; outils d'authenticité de contenu.
+- Contrats & partenariats : membre de la Nemotron Coalition NVIDIA (01/12/2026).
+### Anthropic (complément)
+- Dernière MAJ : 03/12/2026
+- Orientations stratégiques : CIRG (30/11) — attaque quantique sur réseaux de modules sans menace directe pour ML-KEM/ML-DSA ; 02/12/2026 déclaration commune sur la transition post-quantique.
+### Google DeepMind (complément)
+- Dernière MAJ : 03/12/2026 — CellGemma (01/12/2026), 4 Md de paramètres, Apache 2.0, IA santé locale [AlphaSignal/TLDR AI, 1 source].

@@ -778,3 +778,11 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 02/12/2026 | PUBLIQUE-INTL | UK : Arondite, Doubleword premiers contrats programme 180 M£ | Sifted 02/12 | [NOUVEAU — 1 source]
 02/12/2026 | ACADÉMIQUE | Gemini 4 Carbon preuve ; Floodgates 7,5× ; OmniVTA 60 Hz ; CFM Max Planck ; Bel-0 inférence chiffrée | AlphaSignal/TLDR AI 01/12 | [NOUVEAU — 1 source]
 02/12/2026 | LEVÉES | Quandela 130 M€ ; Aries Global 500 M$ ; LionVolt 31 M€ A ; Initiativ 4 M€ ; Briqs 1,5 M€ ; BugBiome 2,5 M£ | Sifted 02/12 | [NOUVEAU — 1 source]
+
+03/12/2026 | PRIVÉE-MONDE | Amazon Ergo (1ʳᵉ sortie open-weights AWS, DeepSWE 74,2 %) ; Trainium3SR ; Bedrock >300 000 orgs | aboutamazon.com 01/12 ; TLDR AI 02/12 | [NOUVEAU — primaire partiel, params/prix 1 source]
+03/12/2026 | NVIDIA | Nemotron 4 (Super début 2027), Nemotron Coalition (Mistral, H Company) ; Trump envisage participation (Bloomberg) ; Kyber Galaxy orbital 2027 | nvidianews 01/12 ; TLDR 02/12 | [NOUVEAU/SUITE de 02/12]
+03/12/2026 | PRIVÉE-MONDE | CIRG 30/11 : attaque quantique Anthropic ne menace pas ML-KEM/ML-DSA ; déclaration commune PQC Anthropic 02/12 (corps non lu) | cirg.org ; anthropic.com/news | [SUITE de 02/12 — confirmé primaire]
+03/12/2026 | PRIVÉE-FR | Mistral Cloud héberge GLM-5.4 (Z.ai) 02/12 ; filigrane Keyrings/TextOrca ; content authenticity | mistral.ai/news 02/12 | [NOUVEAU — source primaire]
+03/12/2026 | PRIVÉE-MONDE | DeepMind CellGemma 4B Apache 2.0 ; Meta Muse Charm 299 $ ; AWS Context GA | AlphaSignal/TLDR AI 02/12 | [NOUVEAU — 1 source]
+03/12/2026 | ACADÉMIQUE | KTH contraintes robots ; State of Physical AI 2026 ; RightNow Mini ; Reward Hacking Benchmark | AlphaSignal/TLDR 02/12 | [NOUVEAU — 1 source]
+03/12/2026 | LEVÉES | Suprema 25 M€ seed ; Refeyn >32 M$ C ; Thermosphr 9 M€ A ; Re-Twin 4,5 M€ ; Agentwork 4,1 M€ ; Planet A fonds 200 M€ | Sifted 03/12 | [NOUVEAU — 1 source, dates à vérifier]
