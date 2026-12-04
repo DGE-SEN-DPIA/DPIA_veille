@@ -22,6 +22,7 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 # France — Écosystème IA
 
 ## Mistral (France, modèles de fondation / LLM / cloud souverain)
+- 04/12/2026 — Produits : « Mistral Crash Dynamics » (03/12), modèle de fondation physique famille Forged, simulation d'ingénierie/crash (chapeau seul lu ; détails à vérifier). Source : mistral.ai/news.
 - Dernière MAJ : 13/07/2026
 - Financement : 12/06/2026 — négociations (stade précoce, termes non arrêtés) pour une levée d'environ 3 Md€ (3,5 Md$) à une valorisation proche de 20 Md€, contre 11,7 Md€ lors de la série C de septembre 2025 (ASML, ~11 %, 1,3 Md€). [Bloomberg/Maddyness/TechCrunch, 12/06/2026]. 25/06/2026 — statu quo, stade précoce.
   **22/07/2026 — Caproasia confirme $3,5 Md / $23 Md** : montant cible désormais $3,5 Md (vs. €3 Md Bloomberg juin 2026) à une valorisation de $23 Md (quasi-doublement vs. €11,7 Md post-Série C sept. 2025). Investisseurs pressentis : ASML, General Catalyst, Lightspeed, DST Global, a16z, Index, NVIDIA, Bpifrance, Xavier Niel. Non close. Usage des fonds déclaré : 1 GW capacité calcul 2030, 200 MW 2027. [Caproasia, 22/07/2026]
@@ -361,6 +362,7 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 # Monde — Grands labos & acteurs majeurs
 
 ## OpenAI (États-Unis, modèles de fondation)
+- 04/12/2026 — Produits : Dots (agents persistants) inclus dans ChatGPT Plus 20 $/mois (02/12) ; partenariat Salesforce étendu (02/12) ; requêtes modèles de raisonnement ×3,5 par utilisateur pro avr.–nov. 2026 ; accord SpaceX : modèles OpenAI maintenus dans Grok Build.
 - Dernière MAJ : 02/07/2026
 - Financement : 08/06/2026 — dépôt confidentiel d'un formulaire S-1 auprès de la SEC en vue d'une IPO, visant une valorisation proche de 1 000 Md$ (contre 852 Md$ lors de la dernière levée privée), Goldman Sachs et Morgan Stanley mandatés ; aucun calendrier de cotation arrêté. [openai.com/CNBC/Fortune, 08-09/06/2026]
 - Produits / modèles : Depuis le 01/06/2026, GPT-5.5, GPT-5.4 et Codex sont en disponibilité générale sur Amazon Bedrock, au tarif first-party OpenAI sans surcoût. [AWS blog, 01/06/2026]
@@ -404,6 +406,7 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - À surveiller : Déclinaison en France des partenariats IA ; positionnement souveraineté vs. hyperscalers pour les opérations européennes.
 
 ## Anthropic (États-Unis, modèles de fondation)
+- 04/12/2026 — Contrats & partenariats : AWS AI Factories, Claude déployable on-prem chez les clients (annonce re:Invent 01/12, Nitro v7, 3-6 mois de mise en place, modèles/prix non confirmés). Signataire de la déclaration commune post-quantique (02/12).
 - Dernière MAJ : 03/07/2026
 - Financement : 01/06/2026 — dépôt confidentiel d'un formulaire S-1, suite à une série H de 65 Md$ valorisant l'entreprise à 965 Md$, run-rate de revenus annualisé > 47 Md$. [anthropic.com/TechCrunch/Fortune, 01/06/2026]
 - Produits / modèles : Claude Fable 5 et Claude Mythos 5 — modèles les plus capables d'Anthropic à ce jour.
@@ -461,6 +464,7 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - À surveiller : Dépôt S-1 public EDGAR (désormais mi-octobre) ; roadshow institutionnel mi-octobre ; listing Nasdaq cible novembre 2026 ; résultats Q3 ; adoption Claude for Government dans les agences EU/FR ; conformité AI Act Art. 28 plugins Claude Marketplace ; LSVP extension plans individuels ; adoption Sonnet 5.5 enterprise ; suites légales/diplomatiques accusation distillation Xiaomi/DeepSeek.
 
 ## Google DeepMind (États-Unis/Royaume-Uni, recherche & modèles)
+- 04/12/2026 — Produits : Gemini 4 Live (02/12) latence 0,39 s, Tau Voice v2 79,6 % ; Gemini 4 Live Translate 70+ langues. Source : blog.google.
 - Dernière MAJ : 10/08/2026
 - Financement : filiale de Google (Alphabet)
 - Produits / modèles : Gemini 2.x (frontière), Gemma (open-weights), AlphaCode, AlphaFold, D4RT (Best Paper CVPR 2026, reconstruction dynamique 4D 18-300× plus rapide que l'état de l'art).
@@ -524,6 +528,7 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - À surveiller : Premiers déploiements Azure Local air-gap avec Mistral ; qualification SecNumCloud ANSSI (non couverte par cet accord) ; impact concurrentiel sur les ESN françaises et les marchés publics.
 
 ## Amazon / AWS (États-Unis, cloud & IA)
+- 04/12/2026 — Athena sur DuckDB (aperçu), Ops Agent (re:Invent) ; hébergement Claude on-prem via AI Factories (01/12).
 - Dernière MAJ : —
 - Financement : —
 - Produits / modèles : —
@@ -1786,3 +1791,10 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - Orientations stratégiques : CIRG (30/11) — attaque quantique sur réseaux de modules sans menace directe pour ML-KEM/ML-DSA ; 02/12/2026 déclaration commune sur la transition post-quantique.
 ### Google DeepMind (complément)
 - Dernière MAJ : 03/12/2026 — CellGemma (01/12/2026), 4 Md de paramètres, Apache 2.0, IA santé locale [AlphaSignal/TLDR AI, 1 source].
+
+
+## Discovery Loop (États-Unis, IA pour la recherche scientifique automatisée) — NOUVEL ENTRANT
+- Dernière MAJ : 04/12/2026
+- Financement : seed 1,2 Md$ (02/12/2026), Radical Ventures et Khosla (leads), Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet ; valorisation non communiquée.
+- Orientations stratégiques : fondée août 2026 par J. Dean, S. Ghemawat, Q. Le, O. Vinyals ; société d'intérêt public, 43 salariés ; outils internes pour expériences de recherche pilotées par IA.
+- À surveiller : produits, valorisation.

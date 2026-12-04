@@ -786,3 +786,10 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 03/12/2026 | PRIVÉE-MONDE | DeepMind CellGemma 4B Apache 2.0 ; Meta Muse Charm 299 $ ; AWS Context GA | AlphaSignal/TLDR AI 02/12 | [NOUVEAU — 1 source]
 03/12/2026 | ACADÉMIQUE | KTH contraintes robots ; State of Physical AI 2026 ; RightNow Mini ; Reward Hacking Benchmark | AlphaSignal/TLDR 02/12 | [NOUVEAU — 1 source]
 03/12/2026 | LEVÉES | Suprema 25 M€ seed ; Refeyn >32 M$ C ; Thermosphr 9 M€ A ; Re-Twin 4,5 M€ ; Agentwork 4,1 M€ ; Planet A fonds 200 M€ | Sifted 03/12 | [NOUVEAU — 1 source, dates à vérifier]
+
+04/12/2026 | PUBLIQUE-INT | NSA avis transition immédiate post-quantique (01/12) ; courbes 256 bits affaiblies selon Valsorda ; déclaration commune labs 02/12 | words.filippo.io 02/12 ; openai.com | [SUITE de 03/12 — lien Anthropic non établi]
+04/12/2026 | PUBLIQUE-EU | Plan Snabe IA industrielle remis 30/11 : 10 leviers, calcul 5→15 % 2030, consultation jusqu'au 22/01/2027 | Euronews 30/11 | [NOUVEAU — 1 source]
+04/12/2026 | LEVÉES | Discovery Loop (Dean/Ghemawat/Le/Vinyals) 1,2 Md$ seed ; Aries 500 M$ (suite) ; Askel 10 M€ ; Tolergyx 8 M€ ; Assuric 2,39 M€ | TechCrunch 02/12 ; Sifted 04/12 | [NOUVEAU]
+04/12/2026 | PRIVÉE-FR | Mistral Crash Dynamics (Forged, physique) 03/12 | mistral.ai/news | [NOUVEAU — chapeau seul]
+04/12/2026 | PRIVÉE-MONDE | Claude on-prem AWS AI Factories (01/12) ; Gemini 4 Live 0,39 s ; OpenAI Dots Plus 20 $ ; Meta/Crux AI location puces ; Athena DuckDB ; Ascend 950DT | AlphaSignal/TLDR 03/12 ; blog.google | [NOUVEAU — partiel primaire]
+04/12/2026 | ACADÉMIQUE | RSI Bench ; ETH soft robot 29× ; FrontierCS 2 ; Analytics Agent Bench | TLDR AI/AlphaSignal 03/12 | [NOUVEAU — 1 source]
