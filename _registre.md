@@ -793,3 +793,12 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 04/12/2026 | PRIVÉE-FR | Mistral Crash Dynamics (Forged, physique) 03/12 | mistral.ai/news | [NOUVEAU — chapeau seul]
 04/12/2026 | PRIVÉE-MONDE | Claude on-prem AWS AI Factories (01/12) ; Gemini 4 Live 0,39 s ; OpenAI Dots Plus 20 $ ; Meta/Crux AI location puces ; Athena DuckDB ; Ascend 950DT | AlphaSignal/TLDR 03/12 ; blog.google | [NOUVEAU — partiel primaire]
 04/12/2026 | ACADÉMIQUE | RSI Bench ; ETH soft robot 29× ; FrontierCS 2 ; Analytics Agent Bench | TLDR AI/AlphaSignal 03/12 | [NOUVEAU — 1 source]
+
+07/12/2026 | PRIVÉE-MONDE/PUBLIQUE | Déclaration conjointe Anthropic/OpenAI cryptographie 05/12 (migration PQC S1 2027, algos non nommés) ; neuf entreprises soutiennent accélération PQC | anthropic.com/news 05/12 ; TechCrunch 05/12 | [SUITE de 04/12 — confirmé primaire]
+07/12/2026 | NVIDIA | 10-Q en retard (dépôt avant 09/12), faiblesses significatives contrôle interne, enquête Huang/Megaspeed, exports | TechCrunch 04/12 | [SUITE de 02/12 — 1 source]
+07/12/2026 | PRIVÉE-MONDE | OpenAI ~50 Md$ ARR fin nov (−20 % vs objectif) ; litige Apollo Research accès | TechCrunch 04/12 ; WSJ via TLDR | [NOUVEAU — contradiction signalée]
+07/12/2026 | PUBLIQUE-FR | Plan Notre IA bilan 6 mois (Adopt AI) ; club utilisateurs Mistral État 09/12 ; assistant IA 41 000 actifs | acteurspublics.fr 03/12 | [NOUVEAU/SUITE — 1 source]
+07/12/2026 | PUBLIQUE-EU/INT | OpenEuroLLM Prelude 9B ; DeepSeek limite possible open weights (WSJ) | TLDR AI 04/12 | [NOUVEAU — 1 source]
+07/12/2026 | PRIVÉE-MONDE | Qwen4-35B-A3B ; MiniMax M4 ; MAI Transcribe 2.5 ; Step 5 ; Meta appareils Muse ; Amazon-Blue Origin Leo ; AWS MadPot +800 % | TLDR/TLDR AI 04/12 ; AI Search 06/12 | [NOUVEAU — 1 source]
+07/12/2026 | ACADÉMIQUE | Kaplan pacing frontier ; Freehand (MSR) ; Plato's Key ; 4-sphères OpenAI ; Holosoma, LightNav, Molmo 3 | anthropic.com/research 04/12 ; AlphaSignal 04/12 ; AI Search 06/12 | [NOUVEAU — 1 source]
+07/12/2026 | LEVÉES | Cognition >3 Md$ à 78 Md$ (03/12) ; Fundora 10 M€ ; Dawn Capital renonce fonds | TechCrunch 03/12 ; Sifted 07/12 | [NOUVEAU — Cognition 1 source]

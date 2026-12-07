@@ -1798,3 +1798,32 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - Financement : seed 1,2 Md$ (02/12/2026), Radical Ventures et Khosla (leads), Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet ; valorisation non communiquée.
 - Orientations stratégiques : fondée août 2026 par J. Dean, S. Ghemawat, Q. Le, O. Vinyals ; société d'intérêt public, 43 salariés ; outils internes pour expériences de recherche pilotées par IA.
 - À surveiller : produits, valorisation.
+
+## Cognition (US, agents de code — Devin)
+- Dernière MAJ : 07/12/2026
+- Financement : 03/12/2026 >3 Md$ à 78 Md$ de valo (Founders Fund, General Catalyst, Lightspeed, Khosla, Avenir) ; 09/2026 2 Md$ à 48 Md$ (a16z, Accel) ; 05/2026 1 Md$ à 26 Md$. ARR ~0,9 Md$ (09/2026) → >1,4 Md$ (12/2026). [TechCrunch 03/12, 1 source]
+- À surveiller : durabilité de la trajectoire de valorisation.
+
+## NVIDIA (US, semi-conducteurs) — ajout 07/12/2026
+- Dernière MAJ : 07/12/2026
+- Orientations / gouvernance : 04/12/2026 10-Q déposé en retard (attendu avant 09/12) ; « faiblesses significatives » du contrôle interne ; enquête du conseil sur J. Huang (Megaspeed) et conformité export ; expéditions Taïwan réexaminées. [TechCrunch 04/12]
+- À surveiller : dépôt du 10-Q, suites au Congrès, éventuelle refonte du conseil.
+
+## OpenAI (US, modèles de fondation) — ajout 07/12/2026
+- Dernière MAJ : 07/12/2026
+- Financement / revenus : ~50 Md$ ARR fin 11/2026, ~20 % sous l'objectif T4 ; publicité ChatGPT ~3 Md$ annualisés (WSJ via TLDR, 1 source).
+- Orientations stratégiques : litige avec Apollo Research sur l'accès d'évaluation (04/12/2026).
+- À surveiller : modèles sectoriels (cybersécurité) annoncés.
+
+## Anthropic (US, modèles de fondation) — ajout 07/12/2026
+- Dernière MAJ : 07/12/2026
+- Orientations stratégiques : 05/12/2026 déclaration conjointe avec OpenAI sur faiblesses cryptographiques ; migration PQC interne avancée au S1 2027 ; 04/12 recherche « pacing the frontier » (Kaplan).
+- À surveiller : algorithmes concernés ; annonce AWS AI Factories non confirmée sur anthropic.com.
+
+## Alibaba (Qwen) (Chine, modèles de fondation) — ajout 07/12/2026
+- Dernière MAJ : 07/12/2026
+- Produits / modèles : Qwen4-35B-A3B (≈35 Md params, 3,8 Md actifs, contexte 1 M, poids Apache) ~03-04/12/2026 [HF blog via TLDR AI].
+
+## MiniMax (Chine, modèles de fondation) — ajout 07/12/2026
+- Dernière MAJ : 07/12/2026
+- Produits / modèles : M4 multimodal, 2,74 T params annoncés, contexte 1 M, 0,80 $/M tokens entrée (~04/12/2026, chiffres éditeur, 1 source).
