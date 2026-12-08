@@ -1827,3 +1827,12 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## MiniMax (Chine, modèles de fondation) — ajout 07/12/2026
 - Dernière MAJ : 07/12/2026
 - Produits / modèles : M4 multimodal, 2,74 T params annoncés, contexte 1 M, 0,80 $/M tokens entrée (~04/12/2026, chiffres éditeur, 1 source).
+
+
+## Mises à jour 08/12/2026
+- NVIDIA — 08/12/2026 : accord non public lié au rachat de Mellanox (2019, 6,9 Md$) rapporté par TechCrunch 07/12 ; 10-Q attendu avant 09/12. À surveiller : enquête export.
+- Cohere (Canada, modèles) — 08/12/2026 : Transcribe 2 (2 Md) et Nano (450 M), open source (TechCrunch 07/12).
+- Google — 08/12/2026 : Gemini 4 Neon, usage record (Pichai) ; AI Ultra abonnés >×2.
+- Viktor — 08/12/2026 : 100 M$ série B, valo 2 Md$ (Sifted 08/12, 1 source).
+- Arondite (UK, défense IA) — 08/12/2026 : 30 M$ menés par HV Capital ; contrat MoD/programme 180 M£.
+- Aikido (Belgique, cyber) — 08/12/2026 : 370 M€ à 4 Md€ (Sifted 07/12, date à vérifier).

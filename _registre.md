@@ -802,3 +802,10 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 07/12/2026 | PRIVÉE-MONDE | Qwen4-35B-A3B ; MiniMax M4 ; MAI Transcribe 2.5 ; Step 5 ; Meta appareils Muse ; Amazon-Blue Origin Leo ; AWS MadPot +800 % | TLDR/TLDR AI 04/12 ; AI Search 06/12 | [NOUVEAU — 1 source]
 07/12/2026 | ACADÉMIQUE | Kaplan pacing frontier ; Freehand (MSR) ; Plato's Key ; 4-sphères OpenAI ; Holosoma, LightNav, Molmo 3 | anthropic.com/research 04/12 ; AlphaSignal 04/12 ; AI Search 06/12 | [NOUVEAU — 1 source]
 07/12/2026 | LEVÉES | Cognition >3 Md$ à 78 Md$ (03/12) ; Fundora 10 M€ ; Dawn Capital renonce fonds | TechCrunch 03/12 ; Sifted 07/12 | [NOUVEAU — Cognition 1 source]
+
+08/12/2026 | NVIDIA | Accord non public Mellanox/Pékin (2019) ; DeepSeek H800+InfiniBand ; accès distant Asie du Sud-Est jusqu'à 11/2026 ; 10-Q avant 09/12 | TechCrunch 07/12 | [SUITE de 07/12 — 1 source]
+08/12/2026 | LEVÉES/CYBER | Cyber Europe 1,7 Md€ 2026 ; Aikido 370 M€ à 4 Md€ ; QIZ 19 M$ A ; Viktor 100 M$ B (2 Md$) ; Arondite 30 M$ HV | Sifted 07-08/12 ; TechCrunch 07/12 | [NOUVEAU/SUITE de 07/12 — 1 source]
+08/12/2026 | PUBLIQUE-INT | UK : Arondite/Doubleword contrats 180 M£ ; ARIA poursuit un contractant (24k fichiers) | Sifted 07-08/12 | [SUITE de 02/12 — 1 source]
+08/12/2026 | PUBLIQUE-FR | Plan Osez l'IA : 27,5 M€ fonds FranceNum ; club Mistral État 09/12 | entreprises.gouv.fr (recherche) | [NOUVEAU — date à vérifier]
+08/12/2026 | PRIVÉE-MONDE | Cohere Transcribe 2 (2 Md) + Nano (450 M) ; Gemini 4 Neon usage record ; Colossus 2 ×2 ; OpenAI litige scolaire ; Tesla-SpaceX fusion annulée ; Instinct x DoorDash | TechCrunch 07/12 ; TLDR AI 07/12 | [NOUVEAU — 1 source]
+08/12/2026 | ACADÉMIQUE | Benchmarking the benchmarks (30 %/21 %) ; Commitment tuning ; DeepMind Formal Papers | TLDR AI 07/12 | [NOUVEAU — 1 source]
