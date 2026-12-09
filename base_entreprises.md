@@ -1836,3 +1836,24 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - Viktor — 08/12/2026 : 100 M$ série B, valo 2 Md$ (Sifted 08/12, 1 source).
 - Arondite (UK, défense IA) — 08/12/2026 : 30 M$ menés par HV Capital ; contrat MoD/programme 180 M£.
 - Aikido (Belgique, cyber) — 08/12/2026 : 370 M€ à 4 Md€ (Sifted 07/12, date à vérifier).
+
+## White Circle (sécurité IA)
+- Dernière MAJ : 09/12/2026
+- Financement : 60 M$ série A, DST Global (lead), valo 500 M$ (Sifted, 09/12/2026) [1 source]
+- À surveiller : clients, produit de contrôle du comportement des modèles
+
+## Quobly (France, quantique silicium)
+- Dernière MAJ : 09/12/2026
+- Financement : 25 M€ série A ; ISALT, ALC Capital, French Defence Innovation Fund (Sifted, 09/12/2026) [1 source]
+
+## Cohere (Canada, modèles)
+- Dernière MAJ : 09/12/2026
+- Produits / modèles : Transcribe 2 (2 Md) et Nano (450 M), Apache 2.0, WER 4,39 % EN (AlphaSignal 08/12/2026)
+
+## NVIDIA (États-Unis, semi-conducteurs)
+- Dernière MAJ : 09/12/2026
+- À surveiller : inculpation SDNY de trois intermédiaires (~2,5 Md$ GPU vers Megaspeed, 08/12/2026) ; 10-Q attendu avant 09/12
+
+## Anthropic (États-Unis, modèles)
+- Dernière MAJ : 09/12/2026
+- Orientations stratégiques : interdiction d'usage de Claude pour la recherche de failles cryptographiques (08/12/2026)

@@ -809,3 +809,9 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 08/12/2026 | PUBLIQUE-FR | Plan Osez l'IA : 27,5 M€ fonds FranceNum ; club Mistral État 09/12 | entreprises.gouv.fr (recherche) | [NOUVEAU — date à vérifier]
 08/12/2026 | PRIVÉE-MONDE | Cohere Transcribe 2 (2 Md) + Nano (450 M) ; Gemini 4 Neon usage record ; Colossus 2 ×2 ; OpenAI litige scolaire ; Tesla-SpaceX fusion annulée ; Instinct x DoorDash | TechCrunch 07/12 ; TLDR AI 07/12 | [NOUVEAU — 1 source]
 08/12/2026 | ACADÉMIQUE | Benchmarking the benchmarks (30 %/21 %) ; Commitment tuning ; DeepMind Formal Papers | TLDR AI 07/12 | [NOUVEAU — 1 source]
+
+09/12/2026 | PRIVÉE-MONDE/PUBLIQUE | Anthropic interdit usage Claude pour failles crypto (Mythos 5.2, Opus 5.5, Fable 5.2) ; NYT faille courbes elliptiques | TechCrunch 08/12 | [SUITE de 07/12 — 1 source]
+09/12/2026 | NVIDIA | Inculpation SDNY Shao/Liaw/Chang, ~2,5 Md$ GPU B200/H200 vers Megaspeed | TechCrunch 08/12 | [SUITE de 08/12 — 1 source]
+09/12/2026 | PUBLIQUE-INT | Microsoft/B. Smith plan 5 points sécurité IA (évaluations publiques, KYC cloud) ; NYT c. SpaceXAI | TechCrunch 08/12 | [NOUVEAU — 1 source]
+09/12/2026 | PRIVÉE-MONDE | Cohere Transcribe 2 WER 4,39 % Apache 2.0 ; Nano Banana 3 calques ; MedGemma 2 ; Codex Capture ; Reflection 839B ; Devin Red Teaming ; Astra Next/GPT-6.3 (rumeur) ; Mistral Vibe/Large 4 | AlphaSignal 08/12 ; TLDR AI 08/12 ; TechCrunch 08/12 | [SUITE/NOUVEAU — 1 source]
+09/12/2026 | LEVÉES | White Circle 60 M$ A ; Quobly 25 M€ A ; ChainCraft 158 M€ ; Hiccup 42 M$ ; Concept 18 M$ ; Bites 6 M$ | Sifted 09/12 ; TechCrunch 08/12 | [NOUVEAU — 1 source]
