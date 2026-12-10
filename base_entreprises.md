@@ -1857,3 +1857,29 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## Anthropic (États-Unis, modèles)
 - Dernière MAJ : 09/12/2026
 - Orientations stratégiques : interdiction d'usage de Claude pour la recherche de failles cryptographiques (08/12/2026)
+
+## NVIDIA (États-Unis, semi-conducteurs) — ajout 10/12/2026
+- Dernière MAJ : 10/12/2026
+- Orientations stratégiques : 10-Q déposé 09/12/2026 — 11 facteurs de risque, contrôles internes non fiables (retraitement possible), 118 Md$ de garanties aux néoclouds (11/2026), charge ~1,8 Md$ sur titres non cotés, ventes via Taïwan sous revue, licences exigées Brésil/Indonésie/Malaisie/Singapour/Thaïlande, H200 Chine arrêté (charge 0,4 Md$). Salaire Huang ramené à 1 $. [TechCrunch, 09/12/2026 — 1 source]
+- À surveiller : acquisition Hugging Face citée à 12,93 Md$ (à vérifier, SEC) ; retraitement ; amendes Taïwan.
+
+## Hugging Face (France/US, plateforme open source) — ajout 10/12/2026
+- Dernière MAJ : 10/12/2026
+- Financement : acquisition par NVIDIA mentionnée comme « en cours », 12,93 Md$ (10-Q NVIDIA via TechCrunch 09/12/2026 — 1 source, à vérifier).
+
+## Anthropic (États-Unis) — ajout 10/12/2026
+- Dernière MAJ : 10/12/2026
+- Produits : Claude Fable 5.2 — candidat planète naine 700–900 km (AlphaSignal 09/12) ; plugin Intuit QuickBooks (MCP, US) ; page Explore des artefacts ; standard WAG co-rédigé (TLDR AI 09/12).
+
+## Mistral — ajout 10/12/2026
+- Dernière MAJ : 10/12/2026
+- À surveiller : aucune publication depuis le 03/12 ; club utilisateurs État (annonce 04/12).
+
+## World Mechanics (États-Unis, interprétabilité IA physique) — ajout 10/12/2026
+- Financement : 30 M$ pré-seed, a16z (lead), Radical Ventures, Laude (09/12/2026, TechCrunch).
+
+## Reflection Robotics (États-Unis, IA physique) — ajout 10/12/2026
+- Produits : RM-1, modèle de fondation robotique (09/12/2026). Financement : 12 M$ seed (Cota, Fusion Fund).
+
+## LatentWorlds (Pays-Bas, données IA physique) — ajout 10/12/2026
+- Financement : 28 M€ seed, Northzone (lead), DST Global (Sifted 10/12/2026).

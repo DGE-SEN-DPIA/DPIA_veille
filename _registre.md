@@ -815,3 +815,11 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 09/12/2026 | PUBLIQUE-INT | Microsoft/B. Smith plan 5 points sécurité IA (évaluations publiques, KYC cloud) ; NYT c. SpaceXAI | TechCrunch 08/12 | [NOUVEAU — 1 source]
 09/12/2026 | PRIVÉE-MONDE | Cohere Transcribe 2 WER 4,39 % Apache 2.0 ; Nano Banana 3 calques ; MedGemma 2 ; Codex Capture ; Reflection 839B ; Devin Red Teaming ; Astra Next/GPT-6.3 (rumeur) ; Mistral Vibe/Large 4 | AlphaSignal 08/12 ; TLDR AI 08/12 ; TechCrunch 08/12 | [SUITE/NOUVEAU — 1 source]
 09/12/2026 | LEVÉES | White Circle 60 M$ A ; Quobly 25 M€ A ; ChainCraft 158 M€ ; Hiccup 42 M$ ; Concept 18 M$ ; Bites 6 M$ | Sifted 09/12 ; TechCrunch 08/12 | [NOUVEAU — 1 source]
+
+10/12/2026 | NVIDIA | 10-Q déposé 09/12 : 11 risques, contrôles internes non fiables, 118 Md$ garanties néoclouds, licences export 5 pays, H200 Chine arrêt ; acquisition Hugging Face 12,93 Md$ (à vérifier) | TechCrunch 09/12 | [SUITE de 09/12 — 1 source]
+10/12/2026 | PUBLIQUE-INT | Hawley : moratoire fédéral 1 an datacenters IA (09/12) | TechCrunch 09/12 | [NOUVEAU — 1 source]
+10/12/2026 | PUBLIQUE-FR | Club utilisateurs Mistral État (annonce 04/12), négociation fonction publique sans accord majoritaire ; réunion 09/12 non confirmée | economie.gouv.fr (recherche) | [SUITE de 09/12]
+10/12/2026 | PUBLIQUE-EU | Omnibus IA : règlement (UE) 2026/1744 ; Scaleup Europe Fund (EQT) | cabinets ; Sifted 10/12 | [NOUVEAU — rappel, dates divergentes]
+10/12/2026 | PRIVÉE-MONDE | Nano Banana 3 ; Claude Fable 5.2 candidat planète naine ; QuickBooks ; Muse Ember 1.1 ; OpenRouter State of AI ; ByteDance Seed | AlphaSignal/TLDR AI 09/12 | [NOUVEAU — 1 source]
+10/12/2026 | ACADÉMIQUE | Update-aware reasoning OpenAI ; Theta ; RM-1 Reflection Robotics | TLDR AI/TechCrunch 09/12 | [NOUVEAU — 1 source]
+10/12/2026 | LEVÉES | Rivan 92 M€ B ; Valkai valo 1,5 Md$ B ; LatentWorlds 28 M€ seed ; World Mechanics 30 M$ ; Donna 12 M$ A ; Reflection Robotics 12 M$ ; Bullhound fonds VII 320 M€ | Sifted 10/12 ; TechCrunch 09/12 | [NOUVEAU — 1 source]
