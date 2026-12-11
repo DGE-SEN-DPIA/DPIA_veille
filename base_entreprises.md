@@ -1883,3 +1883,25 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 
 ## LatentWorlds (Pays-Bas, données IA physique) — ajout 10/12/2026
 - Financement : 28 M€ seed, Northzone (lead), DST Global (Sifted 10/12/2026).
+
+## Nscale (Royaume-Uni, néocloud / datacenters IA)
+- Dernière MAJ : 11/12/2026
+- Financement : IPO prévue 11/2026 reportée à 2027 ; closing de financement visé T1 2027 (TechCrunch 10/12).
+- Contrats & partenariats : campus Monarch (Virginie-Occidentale, 8 GW, 1,38 GW initiaux) dont ~1/3 pour Anthropic (jusqu'à 45 Md$, puces NVIDIA).
+- Orientations stratégiques : 10/12/2026 — « managed ramp-down » du chantier ; pause probable jusqu'en 2027 ; acquisition de 1,65 Md$ abandonnée (Sifted 11/12, 1 source).
+- À surveiller : financement T1 2027 ; effet sur les capacités d'Anthropic.
+
+## NVIDIA (États-Unis, semi-conducteurs)
+- Dernière MAJ : 11/12/2026
+- Orientations stratégiques : 10/12/2026 — modèle de conformité de bout en bout (systèmes complets, propriété conservée, divulgation des utilisateurs finaux, inspections, Fleet Intelligence) présenté à la commission Renseignement de la Chambre ; Huang salaire 1 $ jusqu'à l'exercice 2028.
+- À surveiller : nouvelle audition Warner 01/2027 ; néoclouds en difficulté de financement.
+
+## Google (États-Unis, cloud & IA)
+- Dernière MAJ : 11/12/2026
+- Produits / modèles : 09/12/2026 — agent Gemini pour Workspace (minis, console d'admin, Gemini 4 Neon/Argon/Hydrogen, Claude 5.5 et OpenAI en option) ; Business Standard 14 $/utilisateur/mois annuel.
+- À surveiller : conformité/résidence des données début 2027 ; arrivée d'OpenAI en préversion.
+
+## Black Forest Labs (Allemagne, modèles d'image/vidéo)
+- Dernière MAJ : 11/12/2026
+- Produits / modèles : FLUX 3.1 Video (10/12/2026).
+- Contrats & partenariats : FLUX-mimic avec Mimic Robotics/Audi (07/2026). Rachat de Mimic rapporté par Sifted le 11/12 — non confirmé.

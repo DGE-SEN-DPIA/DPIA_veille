@@ -823,3 +823,10 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 10/12/2026 | PRIVÉE-MONDE | Nano Banana 3 ; Claude Fable 5.2 candidat planète naine ; QuickBooks ; Muse Ember 1.1 ; OpenRouter State of AI ; ByteDance Seed | AlphaSignal/TLDR AI 09/12 | [NOUVEAU — 1 source]
 10/12/2026 | ACADÉMIQUE | Update-aware reasoning OpenAI ; Theta ; RM-1 Reflection Robotics | TLDR AI/TechCrunch 09/12 | [NOUVEAU — 1 source]
 10/12/2026 | LEVÉES | Rivan 92 M€ B ; Valkai valo 1,5 Md$ B ; LatentWorlds 28 M€ seed ; World Mechanics 30 M$ ; Donna 12 M$ A ; Reflection Robotics 12 M$ ; Bullhound fonds VII 320 M€ | Sifted 10/12 ; TechCrunch 09/12 | [NOUVEAU — 1 source]
+
+11/12/2026 | PRIVÉE-MONDE/INFRA | Nscale suspend campus Monarch 8 GW (Anthropic ~1/3 de 1,38 GW, 45 Md$) ; IPO Nscale reportée 2027 ; acquisition 1,65 Md$ abandonnée (Sifted) | TechCrunch 10/12 ; Sifted 11/12 | [NOUVEAU — lié à NVIDIA 10-Q]
+11/12/2026 | NVIDIA | Plan conformité bout en bout (propriété, inspection, KYC, Fleet Intelligence) devant commission Renseignement ; Warner 01/2027 ; Huang 1 $ | TechCrunch 10/12 ; TLDR 10/12 | [SUITE de 10/12 — 1 source]
+11/12/2026 | PUBLIQUE-EU | Rapport Commission « Evaluating AI Models for Harmful Manipulation » (09/12) : 10 scénarios, GPT-6 Luna/Sonnet 5.5/Gemini 3.8 Flash | digital-strategy.ec.europa.eu | [NOUVEAU — primaire]
+11/12/2026 | PRIVÉE-MONDE | Google Gemini agent Workspace GA phasée 09/12 (minis, console, Claude/OpenAI, 14 $) ; OpenAI/Mazda CX-5 −9,3 % ; rapport énergie ChatGPT 0,33 Wh ; Anthropic Explore ; Anthropic MAJ risk report 10/12 ; BFL FLUX 3.1 Video ; Mimic (rumeur rachat BFL) ; Rivian/Uber D2 | VentureBeat 09/12 ; AlphaSignal/TLDR 10/12 ; Sifted 11/12 | [NOUVEAU — 1 source]
+11/12/2026 | ACADÉMIQUE | Meta Universal Brain Model ; Yang-Mills partiel (Quanta 09/12) ; Apollo Scheming Assessments ; recall-eval | TLDR/AlphaSignal 10/12 | [NOUVEAU — 1 source]
+11/12/2026 | LEVÉES/NOUVEAUX | Inherent×Callosum (Faraday) ; Nava 14 M€ ; Minml 9 M$ ; Palantir alums valo 1,35 Md$ ; QuantumLight fonds 1 Md$ (rumeur) | Sifted 11/12 ; TechCrunch 10/12 | [NOUVEAU — 1 source]
