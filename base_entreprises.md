@@ -1905,3 +1905,22 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - Dernière MAJ : 11/12/2026
 - Produits / modèles : FLUX 3.1 Video (10/12/2026).
 - Contrats & partenariats : FLUX-mimic avec Mimic Robotics/Audi (07/2026). Rachat de Mimic rapporté par Sifted le 11/12 — non confirmé.
+
+## Mistral AI (France, modèles de fondation) — complément 14/12/2026
+- Dernière MAJ : 14/12/2026
+- Orientations stratégiques : 10/12/2026, Macron appelle l'Europe à « faire bloc », garantir financement et débouchés en échange d'une approche souveraine (AFP/DHnet) ; valo > 21 Md€ (Série D 3 Md€), Large 4 en octobre.
+- À surveiller : mesures concrètes de soutien ; aucune publication mistral.ai depuis le 03/12.
+
+## OpenAI (États-Unis, modèles de fondation) — complément 14/12/2026
+- Dernière MAJ : 14/12/2026
+- Orientations stratégiques : novembre sous objectifs (entreprise −42 %, +1 % m/m), ARR ~50 Md$ stagnant (WSJ via TechCrunch 12/12) ; GPT-6.3 Astra pour relancer.
+- À surveiller : confirmation OpenAI ; effet prix.
+
+## Anthropic (États-Unis) — complément 14/12/2026
+- Dernière MAJ : 14/12/2026
+- Produits : Claude Duet ouvert sans liste d'attente, 150+ pays, 6 000+ outils (11/12).
+- Orientations stratégiques : MAJ risque R&D 10/12, statut « incertain » ; enquête 490 074 utilisateurs (13/12).
+
+## Karman Industries (refroidissement datacenters)
+- Dernière MAJ : 14/12/2026
+- Financement : Série B 320 M$ (11/12/2026), valo 1,6 Md$ post-money ; Interlagos, Riot Ventures ; Google, Microsoft, Jane Street.

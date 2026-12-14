@@ -830,3 +830,11 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 11/12/2026 | PRIVÉE-MONDE | Google Gemini agent Workspace GA phasée 09/12 (minis, console, Claude/OpenAI, 14 $) ; OpenAI/Mazda CX-5 −9,3 % ; rapport énergie ChatGPT 0,33 Wh ; Anthropic Explore ; Anthropic MAJ risk report 10/12 ; BFL FLUX 3.1 Video ; Mimic (rumeur rachat BFL) ; Rivian/Uber D2 | VentureBeat 09/12 ; AlphaSignal/TLDR 10/12 ; Sifted 11/12 | [NOUVEAU — 1 source]
 11/12/2026 | ACADÉMIQUE | Meta Universal Brain Model ; Yang-Mills partiel (Quanta 09/12) ; Apollo Scheming Assessments ; recall-eval | TLDR/AlphaSignal 10/12 | [NOUVEAU — 1 source]
 11/12/2026 | LEVÉES/NOUVEAUX | Inherent×Callosum (Faraday) ; Nava 14 M€ ; Minml 9 M$ ; Palantir alums valo 1,35 Md$ ; QuantumLight fonds 1 Md$ (rumeur) | Sifted 11/12 ; TechCrunch 10/12 | [NOUVEAU — 1 source]
+
+14/12/2026 | PRIVÉE-MONDE | OpenAI : novembre sous objectifs, entreprise −42 %, +1 % m/m ; ARR ~50 Md$ stable ; GPT-6.2 mal reçu | TechCrunch 12/12 (WSJ) | [SUITE de 07/12 — 1 source]
+14/12/2026 | PUBLIQUE-FR | Macron 10/12 : Europe « fasse bloc » derrière Mistral, « bien public européen » | AFP/DHnet 10/12 | [NOUVEAU — 1 source]
+14/12/2026 | PRIVÉE-MONDE | Anthropic : MAJ risque R&D (statut « incertain ») 10/12 ; Claude Duet sans liste d'attente 11/12 ; enquête 490 074 utilisateurs 13/12 | TLDR AI 11/12 ; AlphaSignal 11/12 ; TechCrunch 13/12 | [SUITE de 11/12 — 1 source]
+14/12/2026 | PUBLIQUE-INT | « Nationalisation douce » IA (Axios) ; initiés sécurité/Encode ; SB 27, AB 1, RAISE 2.0, FRONTIER Act ; NVIDIA audition classifiée 10/12 | TechCrunch 11-12/12 | [NOUVEAU/SUITE de 11/12 — 1 source]
+14/12/2026 | PRIVÉE-MONDE | Gemini Transcribe 1/Live 1 ; GPT-6.3 Astra ; Qwen4-35B-A3B/Qwen-SVG ; SpaceX Colossus 3 zonage ; Google/Mercor | TLDR AI 11/12 ; AI Search 13/12 ; TechCrunch 12/12 | [NOUVEAU — 1 source]
+14/12/2026 | ACADÉMIQUE | Pretraining misalignment (Anthropic) ; Nemotron data ; USDCraft v2 ; Unitree RobotSkills ; HYM140 | TLDR AI/AI Search | [NOUVEAU — 1 source]
+14/12/2026 | LEVÉES | Karman 320 M$ B (1,6 Md$) ; Beebop 20 M$ A ; Manugy 2,5 M€ ; Graphcore/Toon projet (rumeur) | TechCrunch 11/12 ; Sifted 14/12 | [NOUVEAU — 1 source]
