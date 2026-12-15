@@ -1924,3 +1924,28 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## Karman Industries (refroidissement datacenters)
 - Dernière MAJ : 14/12/2026
 - Financement : Série B 320 M$ (11/12/2026), valo 1,6 Md$ post-money ; Interlagos, Riot Ventures ; Google, Microsoft, Jane Street.
+
+## OpenAI (États-Unis, modèles de fondation) — complément 15/12/2026
+- Dernière MAJ : 15/12/2026
+- Produits / modèles : GPT-6.3 Astra (billet et system card 11/12/2026) — entrée audio/vidéo native, mode persistant (>24 h), Terminal-Bench 4.1 67,3 % vs 65,8 % Claude Fable 5.2 et 61,2 % Gemini 4 Neon, 4,40 $/tâche vs 49,98 $ (auto-déclaré) ; Skydive (14/12) contrôle d'ordinateur vocal, Pro, plafonds 5 h/25 h par semaine.
+- Recherche : preprint abc conjecture (11/12), auto-déclaré.
+- À surveiller : effet de Astra sur le CA après novembre sous objectifs ; Perplexity concurrent (35 Md$).
+
+## Perplexity (États-Unis, recherche/agents)
+- Dernière MAJ : 15/12/2026
+- Financement : valo 35 Md$ annoncée 14/12/2026, Nvidia au capital, montant non divulgué ; précédent 20 Md$ (09/2025) ; discussions à 30 Md$+ rapportées 08/2026.
+- Produits / modèles : agents « Computer » / « Teammates » ; entreprises = 48 % du CA (52 des F100) ; >1 000 Md de tokens depuis janvier, 74 % agents.
+- À surveiller : montant et co-investisseurs ; confirmation de la valo (1 source).
+
+## Oracle (États-Unis, cloud/infrastructure IA)
+- Dernière MAJ : 15/12/2026
+- Financement : capex FY2027 90–95 Md$ ; ~110 Md$ décaissements différés (prépaiements clients 40, matériel client 45, financement fournisseur 25) ; facilité fournisseur 15,7 Md$ ; levée 20 Md$ en 2026 (dette/capitaux).
+- Résultats T2 FY2027 (14/12/2026) : CA 22,1 Md$ (+38 %), RPO 638 Md$ (attendu 689), FCF −24,4 Md$.
+- À surveiller : conversion du RPO, exposition à OpenAI.
+
+## Black Forest Labs (Allemagne, image/vidéo → robotique) — MAJ 15/12/2026
+- Rachat de Mimic Robotics (ETH Zurich, 60+ personnes) annoncé 10/12/2026, « neuf chiffres », prix non divulgué ; division BFL Robotics ; Zurich = 3e site ; 175+ salariés ; clients Mimic dont Audi ; FLUX-mimic depuis 07/2026.
+- À surveiller : premiers déploiements industriels ; levée de fonds associée.
+
+## Thinking Machines Lab (US) — MAJ 15/12/2026
+- Produits / modèles : Inkling 2 Mini Base (26,4 Md de paramètres, 3,4 Md actifs, Apache 2.0, sans entraînement de sécurité), publié pour la recherche en alignement [date non confirmée].

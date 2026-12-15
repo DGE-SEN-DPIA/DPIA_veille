@@ -838,3 +838,12 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 14/12/2026 | PRIVÉE-MONDE | Gemini Transcribe 1/Live 1 ; GPT-6.3 Astra ; Qwen4-35B-A3B/Qwen-SVG ; SpaceX Colossus 3 zonage ; Google/Mercor | TLDR AI 11/12 ; AI Search 13/12 ; TechCrunch 12/12 | [NOUVEAU — 1 source]
 14/12/2026 | ACADÉMIQUE | Pretraining misalignment (Anthropic) ; Nemotron data ; USDCraft v2 ; Unitree RobotSkills ; HYM140 | TLDR AI/AI Search | [NOUVEAU — 1 source]
 14/12/2026 | LEVÉES | Karman 320 M$ B (1,6 Md$) ; Beebop 20 M$ A ; Manugy 2,5 M€ ; Graphcore/Toon projet (rumeur) | TechCrunch 11/12 ; Sifted 14/12 | [NOUVEAU — 1 source]
+
+15/12/2026 | PRIVÉE-MONDE | OpenAI GPT-6.3 Astra (billet/system card 11/12 ; Terminal-Bench 4.1 67,3 % ; mode persistant ; usage ×3) ; Skydive 14/12 | openai.com 11-14/12 ; TLDR AI 14/12 ; TechCrunch 14/12 | [SUITE de 14/12 — primaire titres]
+15/12/2026 | PRIVÉE-MONDE | Perplexity valo 35 Md$, Nvidia au capital (14/12) ; contradiction avec 30 Md$+ (08/2026) | TechCrunch 14/12 | [NOUVEAU — 1 source]
+15/12/2026 | INFRA | Oracle T2 FY2027 : RPO 638 Md$ (<689), capex 90-95 Md$, FCF −24,4 Md$, financé jusqu'en 2030 | TechCrunch 14/12 | [NOUVEAU — 1 source]
+15/12/2026 | PUBLIQUE-INT | TRACE Act (09/12) KYC modèles adversaires étrangers ; Global Times 08/12 MiniMax M4/DeepSeek divulgation graduée ; Checkpoint Forensics 2 ; déclaration cryptographes | cryptobriefing/idtechwire ; Global Times ; TLDR AI 14/12 | [NOUVEAU/SUITE de 08-09/12 — 1 source]
+15/12/2026 | PRIVÉE-MONDE | Google Agent Gemini (14/12) US/CA/AU/KR ; Thinking Machines Inkling 2 Mini Base ; Amazon Fauna Sprout | TechCrunch 14/12 ; TLDR AI 14/12 ; CNBC 12/12 | [SUITE de 11/12 / NOUVEAU — 1 source]
+15/12/2026 | PRIVÉE-FR/EU | Black Forest Labs rachète Mimic Robotics (10/12, neuf chiffres) confirmé 3 sources ; division BFL Robotics | tech.eu 10/12 ; Sifted ; BFL | [SUITE de 11/12 — rumeur confirmée]
+15/12/2026 | ACADÉMIQUE | OpenAI preprint abc (11/12) ; Meta PSIVal ; Google math Lean 4 ; base model reversion ; Unsloth Qwen4 8 Go | TLDR AI/AlphaSignal 14/12 | [NOUVEAU — 1 source]
+15/12/2026 | LEVÉES | Perplexity 35 Md$ ; Gain 150 M$ ; PulpoSemi 10,5 M$ ; Prelint 4 M$ ; Kara 8,2 M$ ; Bullhound VII 320 M€ ; Monzo 500 M$ (hors thème) ; data Sifted healthtech/deeptech/US investors | Sifted 14-15/12 ; TechCrunch 14/12 | [NOUVEAU — 1 source]
