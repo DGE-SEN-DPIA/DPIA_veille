@@ -1949,3 +1949,26 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 
 ## Thinking Machines Lab (US) — MAJ 15/12/2026
 - Produits / modèles : Inkling 2 Mini Base (26,4 Md de paramètres, 3,4 Md actifs, Apache 2.0, sans entraînement de sécurité), publié pour la recherche en alignement [date non confirmée].
+
+## Goodfire (US, interprétabilité / audit IA)
+- Dernière MAJ : 16/12/2026
+- Financement : 15/12/2026 série C 200 M$ menée par NEA ; valo 2,1 Md$ (Semafor via TechCrunch) ; nouveaux : Zanbato, Battery, Sound Ventures ; existants : Lightspeed, Juniper, Menlo, Salesforce.
+- Contrats & partenariats : auditeur embarqué OpenAI depuis 11/2026 (avec Apollo, METR, Transluce).
+- À surveiller : standards d'accès des évaluateurs embarqués.
+
+## Calcore (France, data centres IA)
+- Dernière MAJ : 16/12/2026
+- Financement : seed 31 M€ co-mené par Serena et Impala (Sifted 16/12, 1 source).
+- Orientations stratégiques : data centres IA sur sites industriels/centrales existants (contournement des délais de raccordement).
+
+## NVIDIA (US, semi-conducteurs)
+- 16/12/2026 : pause reportée de 4 puces vers la Chine (Reuters via TechCrunch 15/12), RTX Pro 5500 annulé ; Nemotron 3.5 Decision 8B ouvert (15/12).
+
+## DeepSeek (Chine, modèles)
+- 16/12/2026 : V4.1-Flash-1214 (MIT, usage d'ordinateur, appels parallèles, 1 M contexte) — date exacte à confirmer.
+
+## Meta (US) / WhatsApp
+- 16/12/2026 : CMA britannique ordonne l'ouverture de WhatsApp aux agents IA tiers (15/12) ; Muse lancé en Inde.
+
+## Anthropic (US)
+- 16/12/2026 : principes évaluateurs indépendants (15/12) ; widgets mobiles Claude ; routeur Auto Enterprise (bêta) ; opération de recrutement russe perturbée (titre).

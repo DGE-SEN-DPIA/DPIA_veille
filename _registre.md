@@ -847,3 +847,11 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 15/12/2026 | PRIVÉE-FR/EU | Black Forest Labs rachète Mimic Robotics (10/12, neuf chiffres) confirmé 3 sources ; division BFL Robotics | tech.eu 10/12 ; Sifted ; BFL | [SUITE de 11/12 — rumeur confirmée]
 15/12/2026 | ACADÉMIQUE | OpenAI preprint abc (11/12) ; Meta PSIVal ; Google math Lean 4 ; base model reversion ; Unsloth Qwen4 8 Go | TLDR AI/AlphaSignal 14/12 | [NOUVEAU — 1 source]
 15/12/2026 | LEVÉES | Perplexity 35 Md$ ; Gain 150 M$ ; PulpoSemi 10,5 M$ ; Prelint 4 M$ ; Kara 8,2 M$ ; Bullhound VII 320 M€ ; Monzo 500 M$ (hors thème) ; data Sifted healthtech/deeptech/US investors | Sifted 14-15/12 ; TechCrunch 14/12 | [NOUVEAU — 1 source]
+
+16/12/2026 | NVIDIA | Pause livraisons puces Chine (L20, RTX Pro 5000/6000D, 5500 annulé ; >35 Md$ ByteDance/Alibaba/Tencent) | TechCrunch 15/12 (Reuters) | [SUITE de 11/12 — 1 source]
+16/12/2026 | PUBLIQUE-INT | CMA ordonne à Meta d'ouvrir WhatsApp aux agents IA tiers (Instinct, Twin) 15/12 | TechCrunch 15/12 | [NOUVEAU — 1 source]
+16/12/2026 | PUBLIQUE/PRIVÉE | Anthropic principes évaluateurs indépendants 15/12 (titre) ; Goodfire 200 M$ C NEA valo 2,1 Md$ | anthropic.com/news ; TechCrunch 15/12 | [NOUVEAU/SUITE de 10/12]
+16/12/2026 | PUBLIQUE-INT | Allstate : panne 18/11 attribuée à cyberattaques pilotées par IA (SEC 15/12) ; Anthropic opération recrutement Russie (titre) | TechCrunch 15/12 ; anthropic.com | [NOUVEAU — 1 source]
+16/12/2026 | PRIVÉE-MONDE | DeepSeek V4.1-Flash-1214 MIT ; NVIDIA Nemotron 3.5 Decision 8B ; Claude widgets/Auto ; Skydive 26× ; Muse Inde | TLDR AI/AlphaSignal 15/12 ; TechCrunch | [NOUVEAU/SUITE de 15/12 — 1 source]
+16/12/2026 | ACADÉMIQUE | Meta code-proof (Lean) ; Perplexity collaboration vs routage 53,1 % ; AI100 2026 ; Sakana Fugu Max v2 | TLDR AI/AlphaSignal 15/12 | [NOUVEAU — 1 source]
+16/12/2026 | LEVÉES | Goodfire 200 M$ ; Calcore 31 M€ seed ; Sibill 25,6 M€ B ; Zinco 23,3 M€ A ; Assemblean 17,5 M€ A ; Freebuff 15 M$ ; Mentiora 12 M€ ; Iconic 11 M€ | Sifted 16/12 ; TechCrunch 15/12 | [NOUVEAU — 1 source]
