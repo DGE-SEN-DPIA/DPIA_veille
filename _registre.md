@@ -855,3 +855,12 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 16/12/2026 | PRIVÉE-MONDE | DeepSeek V4.1-Flash-1214 MIT ; NVIDIA Nemotron 3.5 Decision 8B ; Claude widgets/Auto ; Skydive 26× ; Muse Inde | TLDR AI/AlphaSignal 15/12 ; TechCrunch | [NOUVEAU/SUITE de 15/12 — 1 source]
 16/12/2026 | ACADÉMIQUE | Meta code-proof (Lean) ; Perplexity collaboration vs routage 53,1 % ; AI100 2026 ; Sakana Fugu Max v2 | TLDR AI/AlphaSignal 15/12 | [NOUVEAU — 1 source]
 16/12/2026 | LEVÉES | Goodfire 200 M$ ; Calcore 31 M€ seed ; Sibill 25,6 M€ B ; Zinco 23,3 M€ A ; Assemblean 17,5 M€ A ; Freebuff 15 M$ ; Mentiora 12 M€ ; Iconic 11 M€ | Sifted 16/12 ; TechCrunch 15/12 | [NOUVEAU — 1 source]
+
+17/12/2026 | PUBLIQUE-INT | 4 procureurs généraux d'États (RI, KY, NM, NH) assignent 10 développeurs frontière (Alphabet, Anthropic, OpenAI, Meta, SpaceX, Alibaba, DeepSeek, Moonshot, Z.ai) : gel, évaluateurs agréés, 10 % calcul sécurité (16/12) | TechCrunch 16/12 | [NOUVEAU — 1 source]
+17/12/2026 | PRIVÉE-MONDE | Déclarations sous serment ex-OpenAI/Anthropic (Sharma, Wang, Korbak) : standards de sécurité affaiblis | TechCrunch 16/12 | [SUITE de 16/12 — 1 source]
+17/12/2026 | PRIVÉE-MONDE | Google Gemini Titanium (modèle cyber, >100 zero-days/48 h, Fairwind Beacon) ; Gemini Decision 2 ; Lyria 4 | TechCrunch 16/12 ; deepmind.google ; TLDR AI | [NOUVEAU — 1 source]
+17/12/2026 | PUBLIQUE-INT | OpenAI propose agence fédérale + mondiale de l'IA (Axios 15/12) ; Google/FTC 1 Md$ école IA désactivable | TLDR 16/12 ; TechCrunch 16/12 | [NOUVEAU — 1 source]
+17/12/2026 | PRIVÉE-MONDE | Anthropic×Arm×HHMI Model Hardware Standard (16/12) ; Claude Code voix/MCP events ; Cognition rachète Zellic ; Boston Dynamics CEO Prasad ; Meta Muse images/vidéo ; Mercor hack | anthropic.com ; AlphaSignal/TLDR 16/12 ; TechCrunch | [NOUVEAU/SUITE — 1 source]
+17/12/2026 | ACADÉMIQUE | METR dissimulation/monitorabilité ; Google/ETH hash Lean ; OpenAI preuve Beal (revendiquée) ; OpenAI Dynamic Weird Machine | TLDR AI/AlphaSignal 16/12 | [NOUVEAU — 1 source]
+17/12/2026 | LEVÉES | Cyera 1 Md$ (valo 20 Md$) ; Ramp 3 Md$ (valo 78 Md$) | TechCrunch 16/12 | [NOUVEAU — 1 source]
+17/12/2026 | DONNÉES | Anthropic Economic Index déc. 2026 : +6 pts productivité secteurs exposés ; 84 % gains forts ; tech européenne >100 Md€ 2026 (+27 %) | TLDR AI 16/12 ; Sifted 17/12 | [NOUVEAU — 1 source]

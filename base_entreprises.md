@@ -1972,3 +1972,22 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 
 ## Anthropic (US)
 - 16/12/2026 : principes évaluateurs indépendants (15/12) ; widgets mobiles Claude ; routeur Auto Enterprise (bêta) ; opération de recrutement russe perturbée (titre).
+
+## Cyera (US, cybersécurité / sécurité des agents IA)
+- Dernière MAJ : 17/12/2026
+- Financement : 16/12/2026 1 Md$ mené par Cyberstarts (Goldman Sachs, Accel, Sequoia, Blackstone) ; valo 20 Md$ (12 Md$ en 06/2026) [TechCrunch, 1 source].
+
+## Ramp (US, finance d'entreprise + IA)
+- Dernière MAJ : 17/12/2026
+- Financement : 2026 — 06 : 750 M$ à 44 Md$ ; 10 : 1,85 Md$ à 60 Md$ ; 16/12 : 3 Md$ primaire à 78 Md$ (Coatue, Thrive, Founders Fund, TPG).
+- Produits : Router, Glass, Inspect (74 % des PR internes, déclaré).
+
+## Google DeepMind — ajout 17/12/2026
+- 16/12/2026 : Gemini Titanium (modèle frontière cyber, partenaires restreints, Fairwind Beacon) ; Gemini Decision 2 ; Lyria 4 ; Gemini Live 1 / Live Duplex 1.
+- À surveiller : accès gouvernemental à Titanium ; plainte des procureurs généraux (Alphabet visé).
+
+## Anthropic / OpenAI — ajout 17/12/2026
+- 16/12/2026 : plainte de 4 procureurs généraux d'États visant les deux (et 8 autres) ; déclarations d'ex-employés sur l'affaiblissement des standards de sécurité. Anthropic : partenariat Arm/HHMI Janelia (Model Hardware Standard) ; Claude Code voix. OpenAI : proposition d'agences fédérale/mondiale (Axios 15/12).
+
+## Cognition (US, agents de code) — 17/12/2026
+- Rachat de Zellic (sécurité), seconde acquisition cyber en deux mois (16/12).
