@@ -864,3 +864,11 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 17/12/2026 | ACADÉMIQUE | METR dissimulation/monitorabilité ; Google/ETH hash Lean ; OpenAI preuve Beal (revendiquée) ; OpenAI Dynamic Weird Machine | TLDR AI/AlphaSignal 16/12 | [NOUVEAU — 1 source]
 17/12/2026 | LEVÉES | Cyera 1 Md$ (valo 20 Md$) ; Ramp 3 Md$ (valo 78 Md$) | TechCrunch 16/12 | [NOUVEAU — 1 source]
 17/12/2026 | DONNÉES | Anthropic Economic Index déc. 2026 : +6 pts productivité secteurs exposés ; 84 % gains forts ; tech européenne >100 Md€ 2026 (+27 %) | TLDR AI 16/12 ; Sifted 17/12 | [NOUVEAU — 1 source]
+
+18/12/2026 | PRIVÉE-FR | Mistral 5 Nano (1 H100, ≈ Haiku 5.5) et Flash 5 (422 Md params, poids ouverts, pré-entraînés avec NVIDIA) 17/12 | TechCrunch 17/12 ; mistral.ai | [NOUVEAU — 1 source]
+18/12/2026 | NVIDIA | Lutnick : règle désactivation puces vers Chine (~1 mois) ; Sénat convoque 4 administrateurs en public + 6 entretiens, janv. 2027 | TechCrunch 17/12 | [SUITE de 16/12 — 1 source]
+18/12/2026 | ACADÉMIQUE/IA PHYSIQUE | Physical Intelligence π1 : horizon 7 min vs 39 s, 30,6 tâches/h | AlphaSignal 17/12 | [NOUVEAU — 1 source, primaire non retrouvé]
+18/12/2026 | PUBLIQUE-INT | Plan décennal Burnham IA/puces souveraines (UK) ; Transluce accès évaluateurs | Sifted 18/12 ; ITV 15/12 ; TechCrunch 17/12 | [NOUVEAU — date à vérifier]
+18/12/2026 | PRIVÉE-FR | Mistral dette 229 M€ garantie État, site Les Ulis (15/12) | The Next Web | [NOUVEAU — 1 source]
+18/12/2026 | PRIVÉE-MONDE | Thinking Machines Inkling Interaction (410 Md) ; valo ~40 Md$ (Wired) ; Titanium détails ; Mercor ; Muse Video 2 ; Claude Conjectures (titre) | TechCrunch 17/12 ; TLDR/AlphaSignal 17/12 | [SUITE — 1 source]
+18/12/2026 | LEVÉES/DONNÉES | Qphox 25 M€ A ; 55 licornes européennes 2026 ; adoption IA 42 % DK / 5 % RO | Sifted 18/12 | [NOUVEAU — 1 source]

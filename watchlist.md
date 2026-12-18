@@ -20,11 +20,11 @@ qui peuvent faire remonter n'importe quelle entreprise hors planning.
 
 |Entreprise|Dernier check|Source primaire|Domaine|
 |-|-|-|-|
-|Mistral|2026-12-17|https://mistral.ai/news/|Modèles de fondation (France)|
-|OpenAI|2026-12-17|https://openai.com/news/|Modèles de fondation|
-|Anthropic|2026-12-17|https://www.anthropic.com/news|Modèles de fondation|
-|Google DeepMind|2026-12-17|https://deepmind.google/discover/blog/|Recherche \& modèles|
-|NVIDIA|2026-12-17|https://blogs.nvidia.com/|Semi-conducteurs / GPU|
+|Mistral|2026-12-18|https://mistral.ai/news/|Modèles de fondation (France)|
+|OpenAI|2026-12-18|https://openai.com/news/|Modèles de fondation|
+|Anthropic|2026-12-18|https://www.anthropic.com/news|Modèles de fondation|
+|Google DeepMind|2026-12-18|https://deepmind.google/discover/blog/|Recherche \& modèles|
+|NVIDIA|2026-12-18|https://blogs.nvidia.com/|Semi-conducteurs / GPU|
 
 \---
 

@@ -1991,3 +1991,23 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 
 ## Cognition (US, agents de code) — 17/12/2026
 - Rachat de Zellic (sécurité), seconde acquisition cyber en deux mois (16/12).
+
+## Mistral AI (France) — ajout 18/12/2026
+- Dernière MAJ : 18/12/2026
+- Financement : dette 229 M€ annoncée 15/12/2026 (La Banque Postale, Crédit Agricole CIB, Natixis CIB, BNP Paribas, Bpifrance, HSBC), garantie État (Garantie des Projets Stratégiques), site des Ulis [1 source].
+- Produits / modèles : 17/12/2026 Mistral Nano (tient sur 1 H100) et Flash 5 (422 Md paramètres), poids ouverts, pré-entraînés avec NVIDIA ; Flash 4 datait de ~4 mois ; auto-déclaré : Nano ≈ Haiku 5.5, Flash 5 ≈ DeepSeek V4.1 Flash, < Kimi K3.1.
+- À surveiller : licence, page primaire détaillée.
+
+## NVIDIA — ajout 18/12/2026
+- Dernière MAJ : 18/12/2026
+- Orientations / régulation : 17/12 Lutnick annonce règle de désactivation des puces à export restreint entrées en Chine (sous ~1 mois) ; Sénat (Scott/Warren) convoque administrateurs en janvier 2027 ; général counsel Teter divergent de Huang.
+- À surveiller : texte de la règle Commerce ; audition janvier 2027.
+
+## Physical Intelligence (US, IA physique) — ajout 18/12/2026
+- Dernière MAJ : 18/12/2026
+- Produits / modèles : π1 (Qwen3 8 Md + encodeur visuel, entraînement conjoint VLA), horizon ~7 min vs 39 s, 30,6 tâches/h vs 9,9, API bêta partenaires [1 source, primaire à retrouver].
+
+## Thinking Machines Lab (US) — ajout 18/12/2026
+- Dernière MAJ : 18/12/2026
+- Produits : Inkling Interaction (aperçu limité 17/12, ~410 Md paramètres, 86,9 vs 86,6 Gemini 4 Live) ; base model multimodal ouvert (AlphaSignal).
+- Financement : levée en cours à ~40 Md$ (Wired, cible 50 Md$) [1 source].
