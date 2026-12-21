@@ -872,3 +872,12 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 18/12/2026 | PRIVÉE-FR | Mistral dette 229 M€ garantie État, site Les Ulis (15/12) | The Next Web | [NOUVEAU — 1 source]
 18/12/2026 | PRIVÉE-MONDE | Thinking Machines Inkling Interaction (410 Md) ; valo ~40 Md$ (Wired) ; Titanium détails ; Mercor ; Muse Video 2 ; Claude Conjectures (titre) | TechCrunch 17/12 ; TLDR/AlphaSignal 17/12 | [SUITE — 1 source]
 18/12/2026 | LEVÉES/DONNÉES | Qphox 25 M€ A ; 55 licornes européennes 2026 ; adoption IA 42 % DK / 5 % RO | Sifted 18/12 | [NOUVEAU — 1 source]
+
+21/12/2026 | PRIVÉE-MONDE/SAFETY | Anthropic : prochain Opus bloquera la recherche sur le pré-entraînement (18/12, McCandlish) ; polémique ; JPM/Wells Fargo couverture ; SB 27 | anthropic.com ; TechCrunch 18-19/12 | [NOUVEAU — 2 sources]
+21/12/2026 | PUBLIQUE-INT | Sénat US adopte S. 6088 (AI Overwatch + Chip Security + Match Act) exports puces Chine, suivi localisation (20/12) ; renvoi Chambre | TechCrunch 20/12 | [SUITE de 18/12 — 1 source]
+21/12/2026 | NVIDIA | Partage de revenus Vera Rubin 200 (premiers ~5 $/h, propriété serveurs, hors US d'abord) | Bloomberg 17/12 via TLDR/relais | [NOUVEAU — 1 source]
+21/12/2026 | PUBLIQUE-INT | Loi TRACE (09/12) obligation d'enregistrement téléchargement modèles ouverts ; lettre Open Intelligence Foundation | The Batch 18/12 | [NOUVEAU — 1 source]
+21/12/2026 | PRIVÉE-MONDE | OpenAI GPT-Live-1.2 full-duplex vidéo (18/12) ; GPT-6.3 Astra détails ; Qwen4-35B-A3B ; Koa Decisions ; Claude Conjectures 100 M$ grants ; Quick Write | TechCrunch 18/12 ; The Batch ; anthropic.com | [NOUVEAU/SUITE — 1-2 sources]
+21/12/2026 | PRIVÉE-FR | Mistral 5 Nano/Flash précisions (prix, 95 Md/7 Md actifs, licence MIT modifiée) ; contradiction sur tailles | AlphaSignal/TLDR 18/12 | [SUITE de 18/12 — à vérifier]
+21/12/2026 | ACADÉMIQUE | Transformeurs bouclés (Inkling 2 Mini, Dory 1.0 4B) ; MLExpert ; Genmo Mochi 2 | AlphaSignal 20/12 ; The Batch ; AI Search | [NOUVEAU — 1 source]
+21/12/2026 | LEVÉES/DONNÉES | BEO 44 M€ A ; Vertical 15 M$ seed ; GoDutch 12 M€ ; Sablefell 7 M$ ; robotique UE 6,6 Md€ 2026 | Sifted 21/12 | [NOUVEAU — 1 source]

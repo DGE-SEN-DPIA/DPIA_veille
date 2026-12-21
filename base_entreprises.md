@@ -2011,3 +2011,24 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - Dernière MAJ : 18/12/2026
 - Produits : Inkling Interaction (aperçu limité 17/12, ~410 Md paramètres, 86,9 vs 86,6 Gemini 4 Live) ; base model multimodal ouvert (AlphaSignal).
 - Financement : levée en cours à ~40 Md$ (Wired, cible 50 Md$) [1 source].
+
+## Anthropic — ajout 21/12/2026
+- Dernière MAJ : 21/12/2026
+- Orientations stratégiques : 18/12/2026, annonce que le prochain Opus bloquera la recherche sur le pré-entraînement ; préférence pour une loi fédérale (délais 60-90 j) ; pré-entraînement du prochain modèle phare retardé d'au moins 6 semaines (essai Amodei 30/11).
+- Produits : Claude Conjectures (17/12, maj 18/12) : 100 M$ de grants, 120 k$ + 100 k$ crédits par projet, examen janvier 2027 ; Quick Write / traduction / 60 langues de dictée (18/12, AlphaSignal).
+- Financement : JPMorgan (obj. 175 $) et Wells Fargo (obj. 150 $) initient la couverture ; IPO (prospectus 19/11/2026) [TechCrunch 18/12, 1 source].
+- À surveiller : réaction réglementaire (SB 27, assignations 16/12), polémique concurrence/sécurité.
+
+## NVIDIA — ajout 21/12/2026
+- Dernière MAJ : 21/12/2026
+- Contrats & partenariats : proposition de partage de revenus Vera Rubin 200 aux clouds (~5 $/h puis partage, NVIDIA propriétaire des serveurs, d'abord hors US) — Bloomberg 17/12 [1 source].
+- Orientations stratégiques : Sénat US adopte S. 6088 le 20/12 (suivi localisation puces) ; audition conseil janvier 2027.
+- À surveiller : vote Chambre, règle Commerce de désactivation.
+
+## Mistral — ajout 21/12/2026
+- Dernière MAJ : 21/12/2026
+- Produits / modèles : Mistral 5 Nano/Flash : tarifs 0,105 $ (Nano) et 0,21/0,60 $ (Flash) par M tokens, contexte 1 M, licence MIT modifiée (AlphaSignal/TLDR 18/12) ; tailles contradictoires entre sources, à vérifier.
+
+## OpenAI — ajout 21/12/2026
+- Dernière MAJ : 21/12/2026
+- Produits / modèles : GPT-Live-1.2 full-duplex vidéo (18/12) ; GPT-6.3 Astra (11/12), 64 vs 65 pour Claude Fable 5.2 (Artificial Analysis), ~4x moins cher par tâche (The Batch).
