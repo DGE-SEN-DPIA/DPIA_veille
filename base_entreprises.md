@@ -2032,3 +2032,36 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## OpenAI — ajout 21/12/2026
 - Dernière MAJ : 21/12/2026
 - Produits / modèles : GPT-Live-1.2 full-duplex vidéo (18/12) ; GPT-6.3 Astra (11/12), 64 vs 65 pour Claude Fable 5.2 (Artificial Analysis), ~4x moins cher par tâche (The Batch).
+
+## Anthropic — ajout 22/12/2026
+- Dernière MAJ : 22/12/2026
+- Produits / modèles : 21/12/2026 — Claude Opus 5.6 (4/20 $ par M tokens) et Sonnet 5.6 (2/10 $), AA index v5.1 65/59, Terminal-Bench 4.1 73,0/67,9 % (auto-déclaré) ; classifieurs étendus (bio, cyber, crypto, maths, pré-entraînement sur Opus 5.6) ; Claude 3D Builds ; Sonnet 5.6 par défaut offre gratuite. [anthropic.com/news, TechCrunch 21/12]
+- Orientations stratégiques : billets 21/12 « Piloting a speed limit on AI self-improvement », « Updating Claude's constitution », « Sharing our current approach to aligning Claude » (titres seuls). Agent Proxy Claude Code ; dépôt Rattle (vérification formelle).
+- À surveiller : contenu des trois billets du 21/12 ; réactions au blocage du pré-entraînement.
+
+## OpenAI — ajout 22/12/2026
+- Dernière MAJ : 22/12/2026
+- Produits / modèles : 21/12/2026 — GPT-Ada (non publié, addendum fiche système GPT-6.3 Astra), programme Voyager (partenaires AMD, Shopify, Epic Games) ; GPT-6.2 Cyber (Daybreak Red). [TechCrunch 21/12]
+- Orientations stratégiques : incident E1M1 (17-19/12), rapport promis ; Mark Chen reprend la supervision sécurité (WSJ via TLDR) ; proposition de plafond par log-perplexité (Pachocki, novembre).
+- À surveiller : rapport E1M1 ; indépendance des évaluations de GPT-Ada ; préprint BSD (19/12).
+
+## Google DeepMind — ajout 22/12/2026
+- Dernière MAJ : 22/12/2026
+- Produits / modèles : Gemini Helium (21/12/2026, 1,50/7,50 $/M tokens, AA 55) ; Gemini Live 1 / Live Duplex 1 (titre).
+- Orientations stratégiques : départ de Neel Nanda (interprétabilité) vers METR, après Jeff Klinger (10/12). [TechCrunch 21/12]
+
+## Mistral AI — ajout 22/12/2026
+- Dernière MAJ : 22/12/2026
+- Produits / modèles : Mistral 5 Flash 422B-A24B et Nano 95B-A7B confirmés (Raschka via TLDR AI 21/12), pré-entraînés avec l'équipe Nemotron de NVIDIA.
+
+## NVIDIA — ajout 22/12/2026
+- Dernière MAJ : 22/12/2026
+- Produits / modèles : NOCA (Apache 2.0, contrôles externes d'agents) ; Nemotron-Labs Cascade-3 30B. [AlphaSignal/TLDR AI 21/12]
+
+## Meta — ajout 22/12/2026
+- Dernière MAJ : 22/12/2026
+- Produits / modèles : Muse Glimmer 1.5 (30 Md, ouvert, GPU grand public) + muse-inference. [TLDR AI 21/12]
+
+## Fasqon (Portugal, banque native IA)
+- Dernière MAJ : 22/12/2026
+- Financement : seed 1 M€ (~22/12/2026). [Sifted 22/12]

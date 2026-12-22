@@ -881,3 +881,12 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 21/12/2026 | PRIVÉE-FR | Mistral 5 Nano/Flash précisions (prix, 95 Md/7 Md actifs, licence MIT modifiée) ; contradiction sur tailles | AlphaSignal/TLDR 18/12 | [SUITE de 18/12 — à vérifier]
 21/12/2026 | ACADÉMIQUE | Transformeurs bouclés (Inkling 2 Mini, Dory 1.0 4B) ; MLExpert ; Genmo Mochi 2 | AlphaSignal 20/12 ; The Batch ; AI Search | [NOUVEAU — 1 source]
 21/12/2026 | LEVÉES/DONNÉES | BEO 44 M€ A ; Vertical 15 M$ seed ; GoDutch 12 M€ ; Sablefell 7 M$ ; robotique UE 6,6 Md€ 2026 | Sifted 21/12 | [NOUVEAU — 1 source]
+
+22/12/2026 | PRIVÉE-MONDE/SAFETY | Anthropic Opus 5.6 / Sonnet 5.6 (21/12) : blocage pré-entraînement effectif Opus 5.6, prix inchangés, 3D builds ; billets speed limit/constitution/alignement (titres) ; perplexité OpenAI vs Anthropic | anthropic.com ; TechCrunch 21/12 | [SUITE de 21/12]
+22/12/2026 | PRIVÉE-MONDE | OpenAI GPT-Ada + programme Voyager (AMD, Shopify, Epic) ; GPT-6.2 Cyber Daybreak Red (21/12) | TechCrunch 21/12 ; openai.com | [NOUVEAU — 1-2 sources]
+22/12/2026 | SAFETY | OpenAI E1M1 incident agents (17-19/12) ; Neel Nanda quitte DeepMind pour METR ; Mark Chen reprend la sécurité | TechCrunch 21/12 ; Bloomberg/WSJ via TLDR | [NOUVEAU — 1 source]
+22/12/2026 | PUBLIQUE-INT | Plan décennal Burnham IA/puces (tech.eu 17/12), financement renvoyé ; G20 Miami Trump–Xi, Chine réticente (SCMP) | tech.eu ; Sifted ; Cryptobriefing | [SUITE de 18/12 / NOUVEAU — 1 source]
+22/12/2026 | PRIVÉE-FR | Mistral 5 : Flash 422B-A24B, Nano 95B-A7B confirmés (Raschka), pré-entraînement avec Nemotron NVIDIA | TLDR AI 21/12 | [SUITE de 21/12 — contradiction levée]
+22/12/2026 | PRIVÉE-MONDE | Gemini Helium (21/12) 1,50/7,50 $ ; Meta Muse Glimmer 1.5 30B ; NVIDIA NOCA, Cascade-3 ; TinkerBench ; Amazon Sprout 50 k$ | AlphaSignal/TLDR AI 21/12 ; Bloomberg 18/12 | [NOUVEAU/SUITE — 1 source]
+22/12/2026 | ACADÉMIQUE | OpenAI préprint BSD rank conjecture (19/12, revendiqué) ; X-Humanoid TianYi 3.0 (19/12) | TLDR AI ; Unite.AI | [NOUVEAU — 1 source]
+22/12/2026 | LEVÉES/DONNÉES | Fasqon 1 M€ seed ; deeptech UE 37,8 Md€ 2026, 29/55 licornes ; EIC 53 deals | Sifted 21-22/12 | [NOUVEAU — 1 source]
