@@ -2065,3 +2065,40 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## Fasqon (Portugal, banque native IA)
 - Dernière MAJ : 22/12/2026
 - Financement : seed 1 M€ (~22/12/2026). [Sifted 22/12]
+
+## OpenAI — ajout 23/12/2026
+- Dernière MAJ : 23/12/2026
+- Orientations stratégiques : 22/12/2026 — safety case approuvée obligatoire avant tout job de recherche avec inférence (Control Room) ; pause automatique sous 30 min sur alerte critique ; revue sous 24 h des environnements signalés ; ≥ 41 pauses de sortie sept.–nov. ; safety case expurgée du run RL IM2. Bureau au Canada ; ChatGPT for Financial Services (titres, 22/12).
+- Produits / modèles : GPT-Ada (CPU conçu, Linux en simulation, moteur JS « jillclimb » ouvert) ; accès sur candidature via Codex/API.
+- À surveiller : rapport E1M1 ; épisode Hugging Face = juillet 2026 (METR 26/08/2026).
+
+## Anthropic — ajout 23/12/2026
+- Dernière MAJ : 23/12/2026
+- Orientations stratégiques : constitution de Claude v2 (21/12/2026) : rôle/caractère, section multi-agents, « passif sûr » si hiérarchie compromise, « corrigibilité » retirée.
+
+## Mistral AI — ajout 23/12/2026
+- Dernière MAJ : 23/12/2026
+- Produits / modèles : Mistral Discovery (22/12/2026), IA de pointe pour les scientifiques [corps non lu].
+- Contrats & partenariats : déclaration d'intention CERN–Mistral, 15/10/2026 (HPCwire).
+- À surveiller : détail Discovery (partenaires, modèles).
+
+## Pigment — ajout 23/12/2026
+- Dernière MAJ : 23/12/2026
+- Contrats & partenariats : SAP en discussions pour le racheter (Sifted 23/12/2026) [1 source, non confirmé].
+
+## Quantum Systems (Allemagne, drones/autonomie)
+- Dernière MAJ : 23/12/2026
+- Financement : Série D 1,2 Md$ à 8 Md$ (juillet 2026, TNW) ; nouvel investissement à 11 Md$ (Sifted 23/12/2026) [1 source].
+
+## Earendil (Pi Roam) — NOUVEAU ENTRANT
+- Dernière MAJ : 23/12/2026
+- Financement : seed 25 M$, USV, Accel, Balderton (TechCrunch via TLDR AI, 21/12/2026) [1 source].
+- Produits / modèles : Pi Roam (OS agentique ouvert) ; Pi Durable 2,4 M téléchargements/semaine.
+
+## Google — ajout 23/12/2026
+- Dernière MAJ : 23/12/2026
+- Produits / modèles : Antigravity mobile (hors UE/UK/CH) ; import d'historique depuis d'autres assistants dans Gemini.
+
+## Meta — ajout 23/12/2026
+- Dernière MAJ : 23/12/2026
+- Produits / modèles : Muse Network ; plainte indienne devant l'autorité de la concurrence contre Muse sur WhatsApp (TechCrunch 22/12/2026).

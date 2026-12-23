@@ -890,3 +890,12 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 22/12/2026 | PRIVÉE-MONDE | Gemini Helium (21/12) 1,50/7,50 $ ; Meta Muse Glimmer 1.5 30B ; NVIDIA NOCA, Cascade-3 ; TinkerBench ; Amazon Sprout 50 k$ | AlphaSignal/TLDR AI 21/12 ; Bloomberg 18/12 | [NOUVEAU/SUITE — 1 source]
 22/12/2026 | ACADÉMIQUE | OpenAI préprint BSD rank conjecture (19/12, revendiqué) ; X-Humanoid TianYi 3.0 (19/12) | TLDR AI ; Unite.AI | [NOUVEAU — 1 source]
 22/12/2026 | LEVÉES/DONNÉES | Fasqon 1 M€ seed ; deeptech UE 37,8 Md€ 2026, 29/55 licornes ; EIC 53 deals | Sifted 21-22/12 | [NOUVEAU — 1 source]
+
+23/12/2026 | SAFETY | OpenAI safety cases obligatoires (Control Room, 41 pauses sept-nov, IM2) ; Hugging Face incident = juillet 2026 (METR 26/08) | openai.com 22/12 ; METR | [SUITE de 22/12 E1M1]
+23/12/2026 | PRIVÉE-FR | Mistral Discovery (22/12), IA pour scientifiques ; CERN 15/10 | mistral.ai 22/12 ; Sifted ; HPCwire | [NOUVEAU — corps non lu]
+23/12/2026 | SAFETY | Anthropic constitution v2 (21/12) lue : rôle/caractère, multi-agents, passif sûr, corrigibilité retirée | anthropic.com 21/12 | [SUITE de 22/12]
+23/12/2026 | PUBLIQUE-INT | Inde : association demande à la CCI de bloquer Muse sur WhatsApp ; Chine : modèles adaptés aux puces nationales | TechCrunch 22/12 ; SCMP via TLDR | [NOUVEAU — titres seuls]
+23/12/2026 | PRIVÉE-FR | SAP en discussions pour racheter Pigment | Sifted 23/12 | [SUITE de 22/10 — 1 source, non confirmé]
+23/12/2026 | PRIVÉE-MONDE | GPT-Ada détails ; Antigravity mobile (hors UE) ; Gemini import mémoire ; Meta Muse Network ; Kimi K3.2 Flash ; GLM 5.4 ; Amazon–Instinct ; Devin iOS | AlphaSignal/TLDR AI 22/12 ; TechCrunch ; CNBC | [NOUVEAU/SUITE — 1 source]
+23/12/2026 | LEVÉES/NOUVEAUX | Earendil seed 25 M$ ; Quantum Systems 11 Md$ ; Petrichor 2,6 M€ ; Nureo 1,08 M€ ; robotique UE 4 Md€ ; Isomorphic plus gros tour 2026 | TLDR AI ; Sifted 23/12 | [NOUVEAU — 1 source]
+23/12/2026 | ACADÉMIQUE | Surge-RSI (arXiv 2612.32598) ; NVIDIA WAM vs VLA ; TianYi 3.0 | TLDR AI ; NVIDIA Research | [NOUVEAU/SUITE — 1 source]
