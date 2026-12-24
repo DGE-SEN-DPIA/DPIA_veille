@@ -899,3 +899,10 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 23/12/2026 | PRIVÉE-MONDE | GPT-Ada détails ; Antigravity mobile (hors UE) ; Gemini import mémoire ; Meta Muse Network ; Kimi K3.2 Flash ; GLM 5.4 ; Amazon–Instinct ; Devin iOS | AlphaSignal/TLDR AI 22/12 ; TechCrunch ; CNBC | [NOUVEAU/SUITE — 1 source]
 23/12/2026 | LEVÉES/NOUVEAUX | Earendil seed 25 M$ ; Quantum Systems 11 Md$ ; Petrichor 2,6 M€ ; Nureo 1,08 M€ ; robotique UE 4 Md€ ; Isomorphic plus gros tour 2026 | TLDR AI ; Sifted 23/12 | [NOUVEAU — 1 source]
 23/12/2026 | ACADÉMIQUE | Surge-RSI (arXiv 2612.32598) ; NVIDIA WAM vs VLA ; TianYi 3.0 | TLDR AI ; NVIDIA Research | [NOUVEAU/SUITE — 1 source]
+
+24/12/2026 | SAFETY | METR évalue contrôle/monitoring agents internes Anthropic (22/12) : 7 vulnérabilités, 861+781 injections, détection ~19 h | metr.org ; TLDR/TechCrunch | [NOUVEAU — 2 sources]
+24/12/2026 | PUBLIQUE-INT | Export Controls Modernization Act (S. 6088) adopté Chambre 331-0 (21/12), attente signature Trump ; Chine menace | SCMP ; WOWT ; WSJ | [SUITE de 21/12 — 2+ sources]
+24/12/2026 | SAFETY | Altman propose agence fédérale (23/12) ; OpenAI rapport EIM-1 « Sonnet for another machine » (23/12) | TechCrunch ; openai.com | [SUITE de 17/12 et 23/12]
+24/12/2026 | PRIVÉE-FR | Mistral Discovery détails : CNRS, Inria, CERN, ASML, Samsung ; Large 4 1T ; Crashtral | mistral.ai 22/12 | [SUITE de 23/12]
+24/12/2026 | PRIVÉE-MONDE | Figure The Loop 400 robots (22/12) ; DeepMind agent de supervision (22/12) ; Anthropic OSS Scanner, saved logins ; Terra Security/Palo Alto | figure.ai ; blog.google ; TLDR/AlphaSignal ; TechCrunch | [NOUVEAU — 1-2 sources]
+24/12/2026 | ACADÉMIQUE/DONNÉES | Vals modèle écrit à la main ; Epoch gap 11 mois ; Sifted : >100 Md€ levés, 55 licornes, 1/5 des entreprises capte 3/4 des gains IA | TLDR AI ; Sifted 24/12 | [NOUVEAU — 1 source]

@@ -2102,3 +2102,15 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## Meta — ajout 23/12/2026
 - Dernière MAJ : 23/12/2026
 - Produits / modèles : Muse Network ; plainte indienne devant l'autorité de la concurrence contre Muse sur WhatsApp (TechCrunch 22/12/2026).
+
+## Figure AI (États-Unis, robotique humanoïde)
+- Dernière MAJ : 24/12/2026
+- Produits / modèles : F.03 ; « The Loop » (22/12/2026) : 400 robots en RL à l’échelle de la flotte, remontée toutes les 5 min.
+- Orientations stratégiques : flotte mondiale de humanoïdes apprenant en continu ; passage bâtiment unique à 400 foyers.
+- À surveiller : résultats publiés, déploiement domestique.
+
+## Mistral AI (France, modèles de fondation)
+- Dernière MAJ : 24/12/2026
+- Produits / modèles : Mistral Discovery (22/12/2026) ; Large 4 (1 T), Crashtral ; Flash/Nano déjà notés.
+- Contrats & partenariats : CNRS, Inria, CERN (intention), ASML, Samsung (Discovery).
+- À surveiller : validation indépendante des chiffres IMO/Erdős (auto-déclarés).
