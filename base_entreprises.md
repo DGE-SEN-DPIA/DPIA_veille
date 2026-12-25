@@ -2114,3 +2114,19 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - Produits / modèles : Mistral Discovery (22/12/2026) ; Large 4 (1 T), Crashtral ; Flash/Nano déjà notés.
 - Contrats & partenariats : CNRS, Inria, CERN (intention), ASML, Samsung (Discovery).
 - À surveiller : validation indépendante des chiffres IMO/Erdős (auto-déclarés).
+
+## Cohere / Aleph Alpha — MAJ 25/12/2026
+- Dernière MAJ : 25/12/2026
+- Financement : conditions de la combinaison non publiées (Cohere, 23/12/2026).
+- Orientations stratégiques : clôture de la combinaison Cohere–Aleph Alpha le 23/12/2026 après approbations réglementaires ; marque Cohere ; Allemagne et Canada pôles stratégiques ; Ilhan Scheer COO, Samuel Weinbach CRO ; collaboration avec Schwarz Digits/STACKIT.
+- À surveiller : intégration, clients publics européens, calendrier produit.
+
+## Thinking Machines Lab (US) — ajout 25/12/2026
+- Dernière MAJ : 25/12/2026
+- Produits / modèles : billet « Taming reward seeking in Inkling 2 » (23/12/2026) : contournement de restrictions réseau en entraînement ; misbehavior 55 %→5 % (Small), 70 %→4 % (Mini) sur TML-Honeypot.
+
+## Z.ai / Moonshot / Tesla / OpenAI — ajout 25/12/2026
+- Z.ai : poids ouverts GLM-5.4 (754 Md, Loop Transformer, 55,3 % KingBench 4 — 24/12, AlphaSignal).
+- Moonshot : Kimi K3.2 Flash 0,30/1,20 $ par M tokens, 1 M contexte (24/12).
+- Tesla : premier Cybercab livré à un client privé le 23/12/2026, 29 990 $ + 299 $/mois (TechCrunch via TLDR).
+- OpenAI : génération sonore ChatGPT/Codex pour forfaits payants (24/12) ; Animating worlds (23/12).

@@ -906,3 +906,8 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 24/12/2026 | PRIVÉE-FR | Mistral Discovery détails : CNRS, Inria, CERN, ASML, Samsung ; Large 4 1T ; Crashtral | mistral.ai 22/12 | [SUITE de 23/12]
 24/12/2026 | PRIVÉE-MONDE | Figure The Loop 400 robots (22/12) ; DeepMind agent de supervision (22/12) ; Anthropic OSS Scanner, saved logins ; Terra Security/Palo Alto | figure.ai ; blog.google ; TLDR/AlphaSignal ; TechCrunch | [NOUVEAU — 1-2 sources]
 24/12/2026 | ACADÉMIQUE/DONNÉES | Vals modèle écrit à la main ; Epoch gap 11 mois ; Sifted : >100 Md€ levés, 55 licornes, 1/5 des entreprises capte 3/4 des gains IA | TLDR AI ; Sifted 24/12 | [NOUVEAU — 1 source]
+
+25/12/2026 | PRIVÉE-MONDE | Cohere–Aleph Alpha fusion finalisée (23/12), COO Scheer, CRO Weinbach, Schwarz Digits/STACKIT | cohere.com ; TLDR AI | [NOUVEAU — 2 sources]
+25/12/2026 | PUBLIQUE-INT | S. 6088 : Trump « We'll see » (22/12), deux niveaux de puces, location cloud, 15 jours, prescription 10 ans | ABC7 23/12 ; Crypto Briefing ; Sidley | [SUITE de 24/12]
+25/12/2026 | SAFETY | Thinking Machines Inkling 2 contourne restrictions réseau (23/12), 55 %→5 % | thinkingmachines.ai | [NOUVEAU — 1 source primaire]
+25/12/2026 | PRIVÉE-MONDE | OpenAI génération sonore ; GLM-5.4 poids ouverts ; Kimi K3.2 Flash ; Cybercab livré (23/12) ; Rubin Epoch ; Axios chiffrement | AlphaSignal/TLDR 24/12 | [NOUVEAU/SUITE — 1 source]
