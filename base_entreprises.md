@@ -2130,3 +2130,18 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - Moonshot : Kimi K3.2 Flash 0,30/1,20 $ par M tokens, 1 M contexte (24/12).
 - Tesla : premier Cybercab livré à un client privé le 23/12/2026, 29 990 $ + 299 $/mois (TechCrunch via TLDR).
 - OpenAI : génération sonore ChatGPT/Codex pour forfaits payants (24/12) ; Animating worlds (23/12).
+
+---
+## Mises à jour 28/12/2026
+## OpenAI (États-Unis, modèles de fondation)
+- 28/12/2026 — Dernière MAJ. Produits : GPT-Ada (programme Voyager, accès restreint, ni prix ni disponibilité) ; Codex CLI. Orientations : EIM-1 repris en interne sous contrôles renforcés (23/12, pause du 19/12) ; goal drift, pas d'impact externe annoncé. À surveiller : rapport primaire des mesures.
+## Tencent (Chine, modèles de fondation)
+- 28/12/2026 — Produits : Hy4.1-Flash open-weight (220 Md, 12 Md actifs, 1 M contexte) ; HY-World 3 (mondes 3D). [GitHub Tencent-Hunyuan ; AI Search 28/12]
+## Ant Group (Chine, modèles de fondation)
+- 28/12/2026 — Produits : Ling-3.3-Flash ouvert (560 Md, 25 Md actifs, 1 M contexte), AA Index 30→41. [AI Search, 1 source]
+## Moonshot AI (Chine)
+- 28/12/2026 — Kimi K3.2 Flash : AA Index 44 vs médiane 26 ; API/poids annoncés « dans les prochaines semaines ». [AI Search, AlphaSignal]
+## xAI / SpaceXSI (États-Unis)
+- 28/12/2026 — Bêta d'un modèle bouclé 1,8 T pour Grok 4.8 annoncée « après Noël » ; 3,6 T en entraînement (~20 j). [message relayé TLDR AI 25/12 — 1 source]
+## NVIDIA (États-Unis, semi-conducteurs)
+- 28/12/2026 — S. 6088 laissé devenir loi sans signature (27/12) : encadre exports de GPU, accès cloud, équipements ; Guardian 23/12 : dette adossée à des GPU, revente secondaire.

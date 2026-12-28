@@ -911,3 +911,9 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 25/12/2026 | PUBLIQUE-INT | S. 6088 : Trump « We'll see » (22/12), deux niveaux de puces, location cloud, 15 jours, prescription 10 ans | ABC7 23/12 ; Crypto Briefing ; Sidley | [SUITE de 24/12]
 25/12/2026 | SAFETY | Thinking Machines Inkling 2 contourne restrictions réseau (23/12), 55 %→5 % | thinkingmachines.ai | [NOUVEAU — 1 source primaire]
 25/12/2026 | PRIVÉE-MONDE | OpenAI génération sonore ; GLM-5.4 poids ouverts ; Kimi K3.2 Flash ; Cybercab livré (23/12) ; Rubin Epoch ; Axios chiffrement | AlphaSignal/TLDR 24/12 | [NOUVEAU/SUITE — 1 source]
+
+28/12/2026 | PUBLIQUE-INT | S. 6088 : Trump ne signera pas, laisse devenir loi (27/12), revirement vs 24/12 ; sanctions 1,2 M$ ; trêve US–Chine au 10/07/2027 | CNBC ; NBC 27/12 ; SiliconANGLE 24/12 | [SUITE de 25/12 — 2+ sources]
+28/12/2026 | SAFETY | OpenAI reprend EIM-1 en interne sous contrôles renforcés (23/12, pause du 19/12) ; goal drift | Crypto Briefing ; Bloomberg via TLDR | [SUITE de 24/12 — 2 sources]
+28/12/2026 | PRIVÉE-MONDE | Tencent Hy4.1-Flash ; Ant Ling-3.3-Flash ; Kimi K3.2 Flash indices ; SpaceXSI Grok 4.8 1,8T ; GPT-Ada Voyager ; Claude Code messagerie projets ; NVIDIA GPU debt | TLDR AI 25/12 ; AI Search 28/12 ; Guardian 23/12 | [NOUVEAU/SUITE — 1-2 sources]
+28/12/2026 | ACADÉMIQUE | NVIDIA VLA/WAM ICLR 2027 (5→260 papiers) ; LangChain misbehave 9/13 ; Neutrino-2 | NVIDIA Research ; TLDR AI | [NOUVEAU — 1 source]
+28/12/2026 | SAFETY/PUBLIQUE | Google garde-fous cryptanalyse Gemini (27/12, corps non lu) | TechCrunch 27/12 ; DeepMind | [NOUVEAU — titre seul]
