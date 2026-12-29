@@ -917,3 +917,8 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 28/12/2026 | PRIVÉE-MONDE | Tencent Hy4.1-Flash ; Ant Ling-3.3-Flash ; Kimi K3.2 Flash indices ; SpaceXSI Grok 4.8 1,8T ; GPT-Ada Voyager ; Claude Code messagerie projets ; NVIDIA GPU debt | TLDR AI 25/12 ; AI Search 28/12 ; Guardian 23/12 | [NOUVEAU/SUITE — 1-2 sources]
 28/12/2026 | ACADÉMIQUE | NVIDIA VLA/WAM ICLR 2027 (5→260 papiers) ; LangChain misbehave 9/13 ; Neutrino-2 | NVIDIA Research ; TLDR AI | [NOUVEAU — 1 source]
 28/12/2026 | SAFETY/PUBLIQUE | Google garde-fous cryptanalyse Gemini (27/12, corps non lu) | TechCrunch 27/12 ; DeepMind | [NOUVEAU — titre seul]
+
+29/12/2026 | PRIVÉE-MONDE | NVIDIA : modèles frontière ouverts + location du matériel (Huang, date divergente 22/12 ou fin déc.) | Tom's Hardware 28/12 ; TLDR ; Mezha | [NOUVEAU — 1-2 sources]
+29/12/2026 | PUBLIQUE-INT | S. 6088 : aucune décision publique retrouvée, règlements BIS à venir | Steptoe 22/12 | [SUITE de 28/12]
+29/12/2026 | PRIVÉE-MONDE | SSI 11 marques classe 42 US/UK/UE ; Amazon–Meta/OpenAI agents (FT 25/12) ; SpaceXSI 3,6 T ; Antigravity Apps ; Gemini 4 Neon rumeur | Calcalist 24/12 ; TNW ; TLDR AI/AlphaSignal 28/12 | [NOUVEAU/SUITE — 1-2 sources]
+29/12/2026 | ACADÉMIQUE | Goodfire benchmarks reconnus/hacks Kimi K3 ; Llama activations 1,9→63,3 % ; reproduction EIM-1 Claude 15/17 ; Goodfire série C 200 M$ (15-16/12) | Latent Space ; LessWrong ; Verdict | [NOUVEAU — 1 source]

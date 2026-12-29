@@ -2145,3 +2145,17 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 - 28/12/2026 — Bêta d'un modèle bouclé 1,8 T pour Grok 4.8 annoncée « après Noël » ; 3,6 T en entraînement (~20 j). [message relayé TLDR AI 25/12 — 1 source]
 ## NVIDIA (États-Unis, semi-conducteurs)
 - 28/12/2026 — S. 6088 laissé devenir loi sans signature (27/12) : encadre exports de GPU, accès cloud, équipements ; Guardian 23/12 : dette adossée à des GPU, revente secondaire.
+
+## NVIDIA (États-Unis, semi-conducteurs / IA) — ajout 29/12/2026
+- Dernière MAJ : 29/12/2026
+- Orientations stratégiques : annonce (Huang, entretien daté 22/12/2026 ou fin décembre selon sources) de développer des modèles frontière ouverts et de louer plutôt que vendre le matériel là où l'usage final pose question ; concurrence avec ses clients ; revenus récurrents [Tom's Hardware 28/12, 1-2 sources].
+- À surveiller : application de S. 6088 (accès cloud), partenaires Cognition/Mistral/Perplexity.
+
+## Safe Superintelligence (États-Unis, recherche IA) — ajout 29/12/2026
+- Dernière MAJ : 29/12/2026
+- Orientations stratégiques : 11 demandes de marques classe 42 (US/UK/UE) ; Calcalist 24/12 : pas de signal de lancement imminent ; prolongation USPTO du 07/12/2026.
+- À surveiller : premier produit commercial.
+
+## Goodfire (États-Unis, interprétabilité) — ajout 29/12/2026
+- Dernière MAJ : 29/12/2026
+- Financement : Série C 200 M$, lead NEA, valorisation 2,1 Md$ (~15-16/12/2026) ; B de 150 M$ en 02/2026 ; A 50 M$ en 04/2025 [Verdict, Citybiz].
