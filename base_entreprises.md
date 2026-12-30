@@ -2159,3 +2159,21 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## Goodfire (États-Unis, interprétabilité) — ajout 29/12/2026
 - Dernière MAJ : 29/12/2026
 - Financement : Série C 200 M$, lead NEA, valorisation 2,1 Md$ (~15-16/12/2026) ; B de 150 M$ en 02/2026 ; A 50 M$ en 04/2025 [Verdict, Citybiz].
+
+## Mistral AI (France) — ajout 30/12/2026
+- Dernière MAJ : 30/12/2026
+- Incident de sécurité : accès d'un intrus à un nombre limité de sandboxes Vibe créées les 03-04/11/2026 (code source, fichiers, historiques possibles) ; clients notifiés par courriel dès le 24/12/2026 ; divulgation publique 27-28/12 ; données copiées non confirmées ; identifiants révoqués ; enquête indépendante avec autorités non nommées (THN, BleepingComputer, TechRadar).
+- À surveiller : avis public, nombre de clients touchés, saisine CNIL/ANSSI.
+
+## Anthropic (États-Unis) — ajout 30/12/2026
+- Dernière MAJ : 30/12/2026
+- Orientations / polémique : module « Umber Finch » de collecte de métadonnées d'appareil dans Claude Desktop (Windows/macOS), retiré en 20.3155.2 ; présenté comme test anti-comptes-fermes/revendeurs (The Register 28/12). Opus 5.6 / Sonnet 5.6 disponibles sur Google Cloud (relais TLDR AI 29/12).
+- À surveiller : réponse officielle, périmètre, angle RGPD.
+
+## Amazon / AWS (États-Unis, cloud & IA) — ajout 30/12/2026
+- Dernière MAJ : 30/12/2026
+- Produits : préversion d'agents gérés Bedrock exécutant le harnais Codex d'OpenAI (TLDR AI 29/12).
+
+## Supermemory (domaine : mémoire d'agents) et Plasmova (petits modèles de raisonnement) — nouveaux entrants, 30/12/2026
+- Dernière MAJ : 30/12/2026
+- Produits / modèles : Supermemory Learner-1 (modèle auxiliaire d'écriture de mémoire) ; Plasmova Superintelligence-1 (72,9 M, Apache 2.0). 1 source chacun.
