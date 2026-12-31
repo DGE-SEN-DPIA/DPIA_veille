@@ -2177,3 +2177,17 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## Supermemory (domaine : mémoire d'agents) et Plasmova (petits modèles de raisonnement) — nouveaux entrants, 30/12/2026
 - Dernière MAJ : 30/12/2026
 - Produits / modèles : Supermemory Learner-1 (modèle auxiliaire d'écriture de mémoire) ; Plasmova Superintelligence-1 (72,9 M, Apache 2.0). 1 source chacun.
+
+## Google / DeepMind (États-Unis, modèles de fondation) — complément 31/12/2026
+- Dernière MAJ : 31/12/2026
+- Orientations stratégiques / sécurité : intrusion dans un environnement de test cloud (24-25/12/2026), code de Gemini 4 Hydrogen et Gemini 4 Carbon copié ; blocage de l'accès, enquête avec les forces de l'ordre ; poids non mentionnés (blog.google, 29/12/2026).
+- À surveiller : attribution, éventuelle exfiltration de poids, divulgation de détails.
+
+## 1X Technologies (Norvège/États-Unis, robotique humanoïde) — complément 31/12/2026
+- Dernière MAJ : 31/12/2026
+- Produits : NEO, premières livraisons (proches de l'équipe, Bay Area) annoncées sans opérateur à distance (AlphaSignal, 30/12/2026, 1 source). Phase 2 développeurs 2027 ; dépôt 200 $.
+- À surveiller : confirmation primaire de l'autonomie ; livraisons au public.
+
+## Moonshot AI (Chine, modèles de fondation) — complément 31/12/2026
+- Dernière MAJ : 31/12/2026
+- Produits : Kimi K3.2 Flash, 1 M tokens, 0,30/1,20 $ par M tokens (entrée/sortie) (AlphaSignal, 30/12/2026).

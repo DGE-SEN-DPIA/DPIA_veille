@@ -928,3 +928,7 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 30/12/2026 | PUBLIQUE-INT | Japon : plan quinquennal ~160 000 Md¥ adopté 25/12 (puces 39 400, IA verticale 7 700, IA physique 4 600) | TNW ; Unite.AI | [NOUVEAU — 2 sources]
 30/12/2026 | PRIVÉE-MONDE | AWS Bedrock agents gérés Codex OpenAI (préversion) ; Codex Cloud aperçus iOS ; Opus/Sonnet 5.6 sur Google Cloud ; NVIDIA voix 7B | TLDR AI/AlphaSignal 29/12 | [NOUVEAU — 1 source]
 30/12/2026 | ACADÉMIQUE | Unitree Dex5-S pen spinning 93,4 % ; Gemma-3 préférences 75 %/80 % ; Supermemory Learner-1 ; Plasmova SI-1 72,9 M | AlphaSignal/TLDR AI 29/12 | [NOUVEAU — 1 source]
+
+31/12/2026 | SAFETY/PRIVÉE-MONDE | Google : intrusion environnement de test (24-25/12), code Gemini 4 Hydrogen/Carbon copié, poids non mentionnés | blog.google 29/12 ; WSJ via TLDR | [NOUVEAU — 1 source primaire + relais]
+31/12/2026 | PRIVÉE-MONDE | 1X NEO : premières livraisons, autonomie annoncée sans téléopérateur (AlphaSignal 30/12) ; Kimi K3.2 Flash tarifs ; Antigravity sessions parallèles ; Moore Threads S180 | AlphaSignal ; TLDR AI 30/12 | [NOUVEAU/SUITE — 1 source]
+31/12/2026 | ACADÉMIQUE | Lean/Langlands GL(n) vérif indépendante ; LessWrong « other labs » ; Ory 47 % agents permissions | TLDR AI ; AlphaSignal 30/12 | [NOUVEAU — 1 source]
