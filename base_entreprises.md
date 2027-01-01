@@ -2191,3 +2191,25 @@ Les sections ci-dessous sont pré-créées à partir de la watchlist. Domaines m
 ## Moonshot AI (Chine, modèles de fondation) — complément 31/12/2026
 - Dernière MAJ : 31/12/2026
 - Produits : Kimi K3.2 Flash, 1 M tokens, 0,30/1,20 $ par M tokens (entrée/sortie) (AlphaSignal, 30/12/2026).
+
+## Anthropic — ajout 01/01/2027
+- Dernière MAJ : 01/01/2027
+- Contrats & partenariats : NYT (30/12/2026) : SpaceX/xAI a utilisé des sorties de Claude pour entraîner Grok > 1 an ; accès Tesla rétabli, ingénieurs Grok exclus, droit d'audit ; Anthropic paierait ~3 Md$/mois de calcul à SpaceX (NYT via Electrek) [à vérifier].
+- Orientations stratégiques : sécurité prioritaire en janvier 2027, soutien à une législation liant calcul R&D IA et jalons de sécurité (TLDR AI 31/12) [1 relais].
+
+## xAI / SpaceX (États-Unis)
+- Dernière MAJ : 01/01/2027
+- Produits / modèles : « Grok 5 » bêta à utilisateurs sélectionnés (31/12, fil X relayé TLDR AI) [non confirmé].
+- À surveiller : contentieux distillation Claude ; fusion Tesla–SpaceX rompue 07/12/2026 (NYT).
+
+## Xiaomi (Chine) — ajout 01/01/2027
+- Dernière MAJ : 01/01/2027
+- Produits / modèles : Xiaomi-Robotics-2 (XR-2), VLA open source Apache 2.0 (30/12/2026) ; 3 294 boîtes pliées en 20 h à l'usine EV ; >200 tâches en langage naturel (TLDR AI 31/12) [primaire non lu].
+
+## Alibaba (Qwen) — ajout 01/01/2027
+- Dernière MAJ : 01/01/2027
+- Produits / modèles : Qwen-Audio-4 (Live, ASR, TTS ; TTS Elo 1 370 n°1 Artificial Analysis) et Qwen-Image-3.5 (31/12/2026) ; TTS limité à la Chine, prix non publiés.
+
+## OpenAI — ajout 01/01/2027
+- Dernière MAJ : 01/01/2027
+- Orientations stratégiques : puce Jalapeño (Broadcom) ; réflexion « full vertical » : optique + HBM (Semafor 30/12) [1 source].

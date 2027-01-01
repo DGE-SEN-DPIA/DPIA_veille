@@ -932,3 +932,10 @@ le même sujet d'un jour à l'autre (ex. « levée série B 30 M€ », « publi
 31/12/2026 | SAFETY/PRIVÉE-MONDE | Google : intrusion environnement de test (24-25/12), code Gemini 4 Hydrogen/Carbon copié, poids non mentionnés | blog.google 29/12 ; WSJ via TLDR | [NOUVEAU — 1 source primaire + relais]
 31/12/2026 | PRIVÉE-MONDE | 1X NEO : premières livraisons, autonomie annoncée sans téléopérateur (AlphaSignal 30/12) ; Kimi K3.2 Flash tarifs ; Antigravity sessions parallèles ; Moore Threads S180 | AlphaSignal ; TLDR AI 30/12 | [NOUVEAU/SUITE — 1 source]
 31/12/2026 | ACADÉMIQUE | Lean/Langlands GL(n) vérif indépendante ; LessWrong « other labs » ; Ory 47 % agents permissions | TLDR AI ; AlphaSignal 30/12 | [NOUVEAU — 1 source]
+
+01/01/2027 | PUBLIQUE-INT/SAFETY | NSA/CISA/NIST : algorithmes menacés par découvertes des labos IA (30/12) : DSA, DH obsolètes, couplages en urgence ; P-256/Ed25519 à abandonner ; P-384/P-521 exclus | Nextgov ; SiliconANGLE 30/12 | [SUITE de 07/12 — 2 sources]
+01/01/2027 | PRIVÉE-MONDE | SpaceX/xAI distillation Claude pour Grok > 1 an (NYT 30/12) ; Tesla rétabli, ingénieurs Grok exclus, audit Anthropic ; Musk conteste | Electrek ; Bloomberg Law 30/12 | [NOUVEAU — 2+ sources]
+01/01/2027 | SAFETY | Anthropic : sécurité priorité janvier, soutien législation calcul R&D lié à jalons sécurité (31/12) | TLDR AI 31/12 | [NOUVEAU — 1 relais]
+01/01/2027 | PRIVÉE-MONDE | Alibaba Qwen-Audio-4 + Qwen-Image-3.5 (31/12) ; Ant LLaDA3.0-Air ; OpenAI Jalapeño full vertical (Semafor 30/12) ; Grok 5 bêta [rumeur] ; NVIDIA SceneAnything | AlphaSignal ; TLDR 31/12 | [NOUVEAU/SUITE — 1-2 sources]
+01/01/2027 | ACADÉMIQUE | Xiaomi XR-2 VLA open source (30/12) 3 294 boîtes/20 h ; robot serviettes 99,4 % | TLDR AI 31/12 | [NOUVEAU — 1 source]
+01/01/2027 | PUBLIQUE-INT | S. 6088 : entrée en vigueur attendue 01/01/2027 sans signature, non confirmée en source officielle | recherche web | [SUITE de 29/12 — à vérifier]
